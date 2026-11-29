@@ -394,19 +394,24 @@
       "descripcion": "Reemplazar inmediatamente el botón/link de MercadoPago por un botón único de WhatsApp con mensaje pre-cargado que incluya el documento elegido y el precio. Eliminar la pantalla de preview intermedia. El flujo debe ser: formulario completado → botón WhatsApp → cierre manual. Paralelamente corregir el frontend_error:1 que puede estar bloqueando el render del CTA en mobile.",
       "fecha": "2026-11-26T20:00:47.276Z",
       "resultado_pendiente": true
+    },
+    {
+      "descripcion": "Verificar en producción real si el botón WhatsApp aparece después del preview. Si no aparece, hardcodear un enlace wa.me visible y funcional directamente en la página de preview, sin condiciones ni JS que lo oculte. El mensaje pre-cargado debe incluir nombre del documento y precio. Eliminar cualquier paso intermedio entre preview y CTA. Hacer prueba end-to-end manual ahora mismo desde mobile y desktop.",
+      "fecha": "2026-11-29T19:02:24.623Z",
+      "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "NO_CAMBIAR",
-  "fecha": "2026-11-28T18:42:31.327Z",
-  "ultima_prioridad": "baja",
-  "ultimo_embudo": null,
+  "ultima_decision": "PROPONER_CAMBIO",
+  "fecha": "2026-11-29T19:02:24.623Z",
+  "ultima_prioridad": "alta",
+  "ultimo_embudo": "Pago iniciado",
   "cambio_activo": {
-    "descripcion": "Reemplazar inmediatamente el botón/link de MercadoPago por un botón único de WhatsApp con mensaje pre-cargado que incluya el documento elegido y el precio. Eliminar la pantalla de preview intermedia. El flujo debe ser: formulario completado → botón WhatsApp → cierre manual. Paralelamente corregir el frontend_error:1 que puede estar bloqueando el render del CTA en mobile.",
+    "descripcion": "Verificar en producción real si el botón WhatsApp aparece después del preview. Si no aparece, hardcodear un enlace wa.me visible y funcional directamente en la página de preview, sin condiciones ni JS que lo oculte. El mensaje pre-cargado debe incluir nombre del documento y precio. Eliminar cualquier paso intermedio entre preview y CTA. Hacer prueba end-to-end manual ahora mismo desde mobile y desktop.",
     "archivo": "checkout.html",
     "tipo": "flujo_pago",
-    "hipotesis": "Si se elimina la dependencia del link de MercadoPago y se reemplaza por cierre vía WhatsApp → al menos 1 venta en las próximas 48h con el volumen actual de tráfico (76 visitas Ads cada 48h).",
+    "hipotesis": "Si el botón WhatsApp es visible y funcional post-preview → al menos 1 inicio de contacto en las próximas 48h con el tráfico actual de Ads.",
     "conv_base": 0,
-    "clics_base": 69
+    "clics_base": 30
   },
-  "cambio_activo_desde": "2026-11-26T20:00:47.276Z"
+  "cambio_activo_desde": "2026-11-29T19:02:24.623Z"
 }
