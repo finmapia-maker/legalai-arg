@@ -401,10 +401,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-11-29T19:02:24.623Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Pago iniciado",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-11-30T23:56:47.601Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "Verificar en producción real si el botón WhatsApp aparece después del preview. Si no aparece, hardcodear un enlace wa.me visible y funcional directamente en la página de preview, sin condiciones ni JS que lo oculte. El mensaje pre-cargado debe incluir nombre del documento y precio. Eliminar cualquier paso intermedio entre preview y CTA. Hacer prueba end-to-end manual ahora mismo desde mobile y desktop.",
     "archivo": "checkout.html",
