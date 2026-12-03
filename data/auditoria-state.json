@@ -406,10 +406,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-02T08:33:24.332Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Pago iniciado → Venta confirmada (drop 100%)",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-03T13:09:04.730Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "Abandonar el flujo WhatsApp como CTA principal. Implementar botón de pago directo con MercadoPago Checkout Pro embebido en la misma página de preview, sin redirección externa. Eliminar cualquier JS condicional que oculte el botón. Hardcodear precio visible junto al CTA. Corregir el frontend_error:1 revisando consola en mobile Chrome. Validar que el botón renderiza en viewport mobile sin scroll.",
     "archivo": "preview.html",
