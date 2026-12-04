@@ -404,19 +404,24 @@
       "descripcion": "Abandonar el flujo WhatsApp como CTA principal. Implementar botón de pago directo con MercadoPago Checkout Pro embebido en la misma página de preview, sin redirección externa. Eliminar cualquier JS condicional que oculte el botón. Hardcodear precio visible junto al CTA. Corregir el frontend_error:1 revisando consola en mobile Chrome. Validar que el botón renderiza en viewport mobile sin scroll.",
       "fecha": "2026-12-02T08:33:24.332Z",
       "resultado_pendiente": true
+    },
+    {
+      "descripcion": "1) Revisar en producción si el botón MercadoPago Checkout Pro está generando preferencia válida y redirigiendo correctamente al sandbox/producción real. 2) Loguear el evento 'payment_return_failed' y revisar si hay silencio en el webhook de confirmación. 3) Corregir los 5 errores frontend detectados en consola mobile Chrome que pueden estar interrumpiendo el flujo post-pago. 4) Agregar un fallback visible: si el checkout no carga en 3 segundos, mostrar botón alternativo con link directo a MP. 5) Validar que la URL de retorno post-pago dispara el evento de venta confirmada correctamente.",
+      "fecha": "2026-12-04T19:38:23.894Z",
+      "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "NO_CAMBIAR",
-  "fecha": "2026-12-03T13:09:04.730Z",
-  "ultima_prioridad": "baja",
-  "ultimo_embudo": null,
+  "ultima_decision": "PROPONER_CAMBIO",
+  "fecha": "2026-12-04T19:38:23.894Z",
+  "ultima_prioridad": "alta",
+  "ultimo_embudo": "Venta confirmada",
   "cambio_activo": {
-    "descripcion": "Abandonar el flujo WhatsApp como CTA principal. Implementar botón de pago directo con MercadoPago Checkout Pro embebido en la misma página de preview, sin redirección externa. Eliminar cualquier JS condicional que oculte el botón. Hardcodear precio visible junto al CTA. Corregir el frontend_error:1 revisando consola en mobile Chrome. Validar que el botón renderiza en viewport mobile sin scroll.",
+    "descripcion": "1) Revisar en producción si el botón MercadoPago Checkout Pro está generando preferencia válida y redirigiendo correctamente al sandbox/producción real. 2) Loguear el evento 'payment_return_failed' y revisar si hay silencio en el webhook de confirmación. 3) Corregir los 5 errores frontend detectados en consola mobile Chrome que pueden estar interrumpiendo el flujo post-pago. 4) Agregar un fallback visible: si el checkout no carga en 3 segundos, mostrar botón alternativo con link directo a MP. 5) Validar que la URL de retorno post-pago dispara el evento de venta confirmada correctamente.",
     "archivo": "preview.html",
     "tipo": "flujo_pago",
-    "hipotesis": "Si el CTA de pago es visible, funcional y sin fricciones en mobile → al menos 1 venta en las próximas 48h con el volumen actual de tráfico.",
+    "hipotesis": "Si el checkout inicia pero no confirma → hay un error en webhook o URL de retorno que impide registrar la venta; corrigiendo el flujo post-pago se recuperan las 5 conversiones pendientes",
     "conv_base": 0,
-    "clics_base": 68
+    "clics_base": 96
   },
-  "cambio_activo_desde": "2026-12-02T08:33:24.332Z"
+  "cambio_activo_desde": "2026-12-04T19:38:23.894Z"
 }
