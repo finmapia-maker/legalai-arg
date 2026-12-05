@@ -411,10 +411,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-04T19:38:23.894Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Venta confirmada",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-05T19:08:33.645Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "1) Revisar en producción si el botón MercadoPago Checkout Pro está generando preferencia válida y redirigiendo correctamente al sandbox/producción real. 2) Loguear el evento 'payment_return_failed' y revisar si hay silencio en el webhook de confirmación. 3) Corregir los 5 errores frontend detectados en consola mobile Chrome que pueden estar interrumpiendo el flujo post-pago. 4) Agregar un fallback visible: si el checkout no carga en 3 segundos, mostrar botón alternativo con link directo a MP. 5) Validar que la URL de retorno post-pago dispara el evento de venta confirmada correctamente.",
     "archivo": "preview.html",
