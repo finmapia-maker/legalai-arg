@@ -1,22 +1,22 @@
 {
-  "fecha": "2026-12-05T19:08:33.645Z",
+  "fecha": "2026-12-06T19:05:16.496Z",
   "periodo_48h": {
-    "visitas": 18,
-    "clics": 75,
+    "visitas": 15,
+    "clics": 39,
     "ventas": 0,
     "tasa_conv": "0.0%",
     "total_ars": 0,
-    "total_eventos": 222,
+    "total_eventos": 147,
     "por_fuente": {
-      "DIRECTO": {
-        "visitas": 7,
-        "clics": 4,
+      "google_ads": {
+        "visitas": 10,
+        "clics": 35,
         "ventas": 0,
         "total_ars": 0
       },
-      "google_ads": {
-        "visitas": 11,
-        "clics": 71,
+      "DIRECTO": {
+        "visitas": 5,
+        "clics": 4,
         "ventas": 0,
         "total_ars": 0
       }
@@ -24,19 +24,19 @@
     "top_documentos": [
       {
         "documento": "index",
-        "eventos": 105,
+        "eventos": 74,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 71,
+        "eventos": 50,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 40,
+        "eventos": 17,
         "ventas": 0,
         "total_ars": 0
       },
@@ -53,7 +53,7 @@
         "total_ars": 0
       },
       {
-        "documento": "Contrato de alquiler temporario turístico",
+        "documento": "Contrato de alquiler de local comercial",
         "eventos": 1,
         "ventas": 0,
         "total_ars": 0
@@ -62,22 +62,22 @@
     "ultimas_conversiones": []
   },
   "periodo_7d": {
-    "visitas": 61,
-    "clics": 221,
+    "visitas": 66,
+    "clics": 226,
     "ventas": 1,
-    "tasa_conv": "0.5%",
+    "tasa_conv": "0.4%",
     "total_ars": 10800,
-    "total_eventos": 764,
+    "total_eventos": 777,
     "por_fuente": {
-      "DIRECTO": {
-        "visitas": 16,
-        "clics": 4,
+      "google_ads": {
+        "visitas": 49,
+        "clics": 221,
         "ventas": 0,
         "total_ars": 0
       },
-      "google_ads": {
-        "visitas": 45,
-        "clics": 216,
+      "DIRECTO": {
+        "visitas": 17,
+        "clics": 4,
         "ventas": 0,
         "total_ars": 0
       },
@@ -97,43 +97,43 @@
       },
       {
         "documento": "index",
-        "eventos": 376,
+        "eventos": 389,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 254,
+        "eventos": 252,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 95,
+        "eventos": 94,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de local comercial",
-        "eventos": 16,
+        "eventos": 17,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de compraventa de inmueble",
-        "eventos": 7,
+        "eventos": 8,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "planes",
+        "eventos": 5,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler temporario turístico",
         "eventos": 5,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "planes",
-        "eventos": 4,
         "ventas": 0,
         "total_ars": 0
       },
@@ -398,49 +398,47 @@
     ]
   },
   "embudo_eventos": {
-    "page_view": 18,
-    "click_pagar": 5,
-    "form_first_input": 8,
-    "preview_live_ok": 10,
-    "cta_generador": 23,
-    "scroll_75pct": 25,
-    "scroll_50pct": 21,
-    "cta_doc_inline": 8,
-    "click_residencial": 7,
-    "scroll_25pct": 19,
-    "ads_landing_view": 62,
-    "inicio_formulario": 6,
-    "doc_selected": 6,
-    "frontend_error": 2,
-    "click_comercial": 1,
-    "click_temporario": 1
+    "scroll_75pct": 18,
+    "page_view": 15,
+    "ads_landing_view": 46,
+    "scroll_25pct": 15,
+    "scroll_50pct": 13,
+    "preview_live_ok": 5,
+    "cta_generador": 15,
+    "doc_selected": 5,
+    "click_pagar": 2,
+    "form_first_input": 3,
+    "cta_doc_inline": 2,
+    "click_residencial": 4,
+    "inicio_formulario": 3,
+    "frontend_error": 1
   },
-  "total_eventos": 222,
+  "total_eventos": 147,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 18,
+      "count": 15,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 23,
-      "drop_pct": 0
+      "count": 11,
+      "drop_pct": 27
     },
     {
       "label": "Inicio formulario",
-      "count": 14,
-      "drop_pct": 39
+      "count": 6,
+      "drop_pct": 45
     },
     {
       "label": "Preview live OK",
-      "count": 10,
-      "drop_pct": 29
+      "count": 5,
+      "drop_pct": 17
     },
     {
       "label": "Pago iniciado",
-      "count": 5,
-      "drop_pct": 50
+      "count": 2,
+      "drop_pct": 60
     },
     {
       "label": "Venta confirmada",
@@ -473,28 +471,28 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 70,
+      "count": 52,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 23,
-      "drop_pct": 67
+      "count": 11,
+      "drop_pct": 79
     },
     {
       "label": "Ads inicio formulario",
-      "count": 21,
-      "drop_pct": 9
+      "count": 7,
+      "drop_pct": 36
     },
     {
       "label": "Ads preview OK",
-      "count": 9,
-      "drop_pct": 57
+      "count": 4,
+      "drop_pct": 43
     },
     {
       "label": "Ads inicio pago",
-      "count": 4,
-      "drop_pct": 56
+      "count": 1,
+      "drop_pct": 75
     },
     {
       "label": "Ads vuelta sin pago",
@@ -508,12 +506,12 @@
     }
   ],
   "alertas_tracking": {
-    "frontend_errors": 2,
+    "frontend_errors": 1,
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
-    "form_first_input": 8,
-    "doc_selected": 6
+    "form_first_input": 3,
+    "doc_selected": 5
   },
   "cuello_botella": {
     "funnel": "doc",
@@ -523,10 +521,10 @@
   },
   "diagnostico": {
     "problemas": [
-      "Errores frontend detectados: 2 → revisar consola/compatibilidad mobile.",
+      "Errores frontend detectados: 1 → revisar consola/compatibilidad mobile.",
       "Muchos clics sin ventas → problema probable en precio, checkout o confianza.",
       "Tasa de conv muy baja (0.0%) → revisar copy, precio o flujo de pago",
-      "Fuente \"google_ads\": 71 clics y 0 ventas → landing o segmentación"
+      "Fuente \"google_ads\": 35 clics y 0 ventas → landing o segmentación"
     ],
     "oportunidades": [],
     "estado": "PROBLEMA"
