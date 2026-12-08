@@ -409,19 +409,24 @@
       "descripcion": "1) Revisar en producción si el botón MercadoPago Checkout Pro está generando preferencia válida y redirigiendo correctamente al sandbox/producción real. 2) Loguear el evento 'payment_return_failed' y revisar si hay silencio en el webhook de confirmación. 3) Corregir los 5 errores frontend detectados en consola mobile Chrome que pueden estar interrumpiendo el flujo post-pago. 4) Agregar un fallback visible: si el checkout no carga en 3 segundos, mostrar botón alternativo con link directo a MP. 5) Validar que la URL de retorno post-pago dispara el evento de venta confirmada correctamente.",
       "fecha": "2026-12-04T19:38:23.894Z",
       "resultado_pendiente": true
+    },
+    {
+      "descripcion": "1) Verificar en logs del servidor si MercadoPago está enviando el webhook POST a la URL configurada y si el servidor responde 200. 2) Revisar que la preferencia generada usa credenciales de producción reales (no sandbox). 3) Implementar confirmación de pago por polling activo como fallback: si el usuario vuelve con ?status=approved, mostrar confirmación aunque el webhook no llegó. 4) Loguear el ID de preferencia generado por cada intento de pago y cruzarlo con el panel de MercadoPago para confirmar si el pago existe del lado de MP. 5) Eliminar el botón fallback de 3 segundos si interfiere con el render del botón principal MP.",
+      "fecha": "2026-12-08T01:26:30.532Z",
+      "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "NO_CAMBIAR",
-  "fecha": "2026-12-06T19:05:16.496Z",
-  "ultima_prioridad": "baja",
-  "ultimo_embudo": null,
+  "ultima_decision": "PROPONER_CAMBIO",
+  "fecha": "2026-12-08T01:26:30.532Z",
+  "ultima_prioridad": "alta",
+  "ultimo_embudo": "Venta confirmada",
   "cambio_activo": {
-    "descripcion": "1) Revisar en producción si el botón MercadoPago Checkout Pro está generando preferencia válida y redirigiendo correctamente al sandbox/producción real. 2) Loguear el evento 'payment_return_failed' y revisar si hay silencio en el webhook de confirmación. 3) Corregir los 5 errores frontend detectados en consola mobile Chrome que pueden estar interrumpiendo el flujo post-pago. 4) Agregar un fallback visible: si el checkout no carga en 3 segundos, mostrar botón alternativo con link directo a MP. 5) Validar que la URL de retorno post-pago dispara el evento de venta confirmada correctamente.",
-    "archivo": "preview.html",
+    "descripcion": "1) Verificar en logs del servidor si MercadoPago está enviando el webhook POST a la URL configurada y si el servidor responde 200. 2) Revisar que la preferencia generada usa credenciales de producción reales (no sandbox). 3) Implementar confirmación de pago por polling activo como fallback: si el usuario vuelve con ?status=approved, mostrar confirmación aunque el webhook no llegó. 4) Loguear el ID de preferencia generado por cada intento de pago y cruzarlo con el panel de MercadoPago para confirmar si el pago existe del lado de MP. 5) Eliminar el botón fallback de 3 segundos si interfiere con el render del botón principal MP.",
+    "archivo": "checkout.html",
     "tipo": "flujo_pago",
-    "hipotesis": "Si el checkout inicia pero no confirma → hay un error en webhook o URL de retorno que impide registrar la venta; corrigiendo el flujo post-pago se recuperan las 5 conversiones pendientes",
+    "hipotesis": "Si el webhook no está recibiendo confirmación de MP o las credenciales son de sandbox → 0 ventas aunque el usuario pague correctamente",
     "conv_base": 0,
-    "clics_base": 96
+    "clics_base": 35
   },
-  "cambio_activo_desde": "2026-12-04T19:38:23.894Z"
+  "cambio_activo_desde": "2026-12-08T01:26:30.532Z"
 }
