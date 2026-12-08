@@ -416,10 +416,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-08T01:26:30.532Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Venta confirmada",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-08T22:14:58.218Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "1) Verificar en logs del servidor si MercadoPago está enviando el webhook POST a la URL configurada y si el servidor responde 200. 2) Revisar que la preferencia generada usa credenciales de producción reales (no sandbox). 3) Implementar confirmación de pago por polling activo como fallback: si el usuario vuelve con ?status=approved, mostrar confirmación aunque el webhook no llegó. 4) Loguear el ID de preferencia generado por cada intento de pago y cruzarlo con el panel de MercadoPago para confirmar si el pago existe del lado de MP. 5) Eliminar el botón fallback de 3 segundos si interfiere con el render del botón principal MP.",
     "archivo": "checkout.html",
