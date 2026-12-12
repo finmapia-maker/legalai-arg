@@ -421,10 +421,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-11T04:13:19.517Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Pago iniciado",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-12T03:59:05.757Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "1) Reemplazar temporalmente el botón MercadoPago Checkout Pro por un botón de transferencia bancaria o pago manual como método alternativo visible para diagnosticar si el problema es el botón MP o la intención de pago. 2) Agregar heatmap o log de clicks en el área del botón MP para confirmar si el usuario hace click y no pasa nada vs si directamente no clickea. 3) Verificar que el botón MP se renderiza correctamente en mobile (los 2 errores frontend pueden estar bloqueando el render). 4) Mostrar precio total visible justo arriba del botón antes del checkout. 5) Reducir fricción del formulario: si hay más de 3 campos antes del pago, colapsar campos opcionales.",
     "archivo": "checkout.html",
