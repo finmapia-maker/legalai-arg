@@ -431,10 +431,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-16T04:57:51.208Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Ads click documento",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-16T20:10:48.263Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "Crear o ajustar landing específica para tráfico de Ads que destaque el documento más vendido (el que convirtió por fuente directa) como opción principal y visible above the fold, eliminando fricción de elección. Reducir opciones visibles al llegar desde Ads a 1 documento destacado con CTA directo.",
     "archivo": "index.html",
