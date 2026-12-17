@@ -1,16 +1,22 @@
 {
-  "fecha": "2026-12-16T20:10:48.263Z",
+  "fecha": "2026-12-17T17:07:13.934Z",
   "periodo_48h": {
-    "visitas": 17,
-    "clics": 56,
+    "visitas": 15,
+    "clics": 68,
     "ventas": 0,
     "tasa_conv": "0.0%",
     "total_ars": 0,
-    "total_eventos": 219,
+    "total_eventos": 233,
     "por_fuente": {
       "google_ads": {
-        "visitas": 14,
-        "clics": 56,
+        "visitas": 10,
+        "clics": 67,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      "DIRECTO": {
+        "visitas": 5,
+        "clics": 1,
         "ventas": 0,
         "total_ars": 0
       },
@@ -19,36 +25,36 @@
         "clics": 0,
         "ventas": 0,
         "total_ars": 0
-      },
-      "DIRECTO": {
-        "visitas": 3,
-        "clics": 0,
-        "ventas": 0,
-        "total_ars": 0
       }
     },
     "top_documentos": [
       {
         "documento": "index",
-        "eventos": 93,
+        "eventos": 94,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 86,
+        "eventos": 90,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 21,
+        "eventos": 27,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Notificación MercadoPago",
         "eventos": 6,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de compraventa de inmueble",
+        "eventos": 4,
         "ventas": 0,
         "total_ars": 0
       },
@@ -65,14 +71,20 @@
         "total_ars": 0
       },
       {
-        "documento": "Contrato de compraventa de inmueble",
-        "eventos": 3,
+        "documento": "planes",
+        "eventos": 2,
         "ventas": 0,
         "total_ars": 0
       },
       {
-        "documento": "planes",
-        "eventos": 2,
+        "documento": "Acuerdo de confidencialidad NDA bilateral",
+        "eventos": 1,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Términos y condiciones para sitio web o app",
+        "eventos": 1,
         "ventas": 0,
         "total_ars": 0
       }
@@ -80,16 +92,22 @@
     "ultimas_conversiones": []
   },
   "periodo_7d": {
-    "visitas": 66,
+    "visitas": 62,
     "clics": 230,
     "ventas": 2,
     "tasa_conv": "0.9%",
     "total_ars": 18400,
-    "total_eventos": 800,
+    "total_eventos": 788,
     "por_fuente": {
       "google_ads": {
-        "visitas": 51,
-        "clics": 227,
+        "visitas": 45,
+        "clics": 226,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      "DIRECTO": {
+        "visitas": 17,
+        "clics": 2,
         "ventas": 0,
         "total_ars": 0
       },
@@ -98,12 +116,6 @@
         "clics": 2,
         "ventas": 2,
         "total_ars": 18400
-      },
-      "DIRECTO": {
-        "visitas": 15,
-        "clics": 1,
-        "ventas": 0,
-        "total_ars": 0
       }
     },
     "top_documentos": [
@@ -115,25 +127,25 @@
       },
       {
         "documento": "index",
-        "eventos": 383,
+        "eventos": 366,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 249,
+        "eventos": 248,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 102,
+        "eventos": 107,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de local comercial",
-        "eventos": 19,
+        "eventos": 17,
         "ventas": 0,
         "total_ars": 0
       },
@@ -157,7 +169,7 @@
       },
       {
         "documento": "Contrato de compraventa de inmueble",
-        "eventos": 7,
+        "eventos": 8,
         "ventas": 0,
         "total_ars": 0
       },
@@ -684,48 +696,49 @@
     ]
   },
   "embudo_eventos": {
-    "ads_landing_view": 79,
-    "page_view": 17,
-    "form_first_input": 5,
-    "scroll_25pct": 22,
-    "cta_generador": 17,
-    "scroll_75pct": 24,
-    "cta_doc_inline": 2,
+    "ads_landing_view": 84,
+    "scroll_75pct": 22,
     "scroll_50pct": 15,
-    "doc_selected": 5,
-    "preview_live_ok": 11,
+    "doc_selected": 8,
+    "cta_generador": 21,
+    "cta_doc_inline": 5,
+    "scroll_25pct": 21,
+    "page_view": 15,
+    "form_first_input": 8,
+    "click_pagar": 3,
+    "frontend_error": 2,
+    "inicio_formulario": 7,
+    "preview_live_ok": 10,
+    "click_residencial": 5,
     "payment_webhook_received": 6,
-    "click_residencial": 6,
-    "inicio_formulario": 6,
-    "click_comercial": 1,
-    "click_pagar": 3
+    "click_comercial": 1
   },
-  "total_eventos": 219,
+  "total_eventos": 233,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 17,
+      "count": 15,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 14,
-      "drop_pct": 18
+      "count": 19,
+      "drop_pct": 0
     },
     {
       "label": "Inicio formulario",
-      "count": 11,
+      "count": 15,
       "drop_pct": 21
     },
     {
       "label": "Preview live OK",
-      "count": 11,
-      "drop_pct": 0
+      "count": 10,
+      "drop_pct": 33
     },
     {
       "label": "Pago iniciado",
       "count": 3,
-      "drop_pct": 73
+      "drop_pct": 70
     },
     {
       "label": "Venta confirmada",
@@ -758,28 +771,28 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 92,
+      "count": 93,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 14,
-      "drop_pct": 85
+      "count": 18,
+      "drop_pct": 81
     },
     {
       "label": "Ads inicio formulario",
-      "count": 13,
-      "drop_pct": 7
+      "count": 19,
+      "drop_pct": 0
     },
     {
       "label": "Ads preview OK",
-      "count": 11,
-      "drop_pct": 15
+      "count": 10,
+      "drop_pct": 47
     },
     {
       "label": "Ads inicio pago",
       "count": 3,
-      "drop_pct": 73
+      "drop_pct": 70
     },
     {
       "label": "Ads vuelta sin pago",
@@ -793,12 +806,12 @@
     }
   ],
   "alertas_tracking": {
-    "frontend_errors": 0,
+    "frontend_errors": 2,
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
-    "form_first_input": 5,
-    "doc_selected": 5
+    "form_first_input": 8,
+    "doc_selected": 8
   },
   "cuello_botella": {
     "funnel": "doc",
@@ -808,9 +821,10 @@
   },
   "diagnostico": {
     "problemas": [
+      "Errores frontend detectados: 2 → revisar consola/compatibilidad mobile.",
       "Muchos clics sin ventas → problema probable en precio, checkout o confianza.",
       "Tasa de conv muy baja (0.0%) → revisar copy, precio o flujo de pago",
-      "Fuente \"google_ads\": 56 clics y 0 ventas → landing o segmentación"
+      "Fuente \"google_ads\": 67 clics y 0 ventas → landing o segmentación"
     ],
     "oportunidades": [],
     "estado": "PROBLEMA"
