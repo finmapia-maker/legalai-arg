@@ -436,10 +436,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-18T16:38:36.290Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Pago iniciado → Venta confirmada",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-19T15:43:24.400Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "1) Verificar en panel MercadoPago si los 2 pagos iniciados fueron aprobados pero no registrados (problema de webhook o URL de retorno). 2) Revisar y corregir los 3 errores frontend en consola mobile, priorizando cualquier script que bloquee el redirect post-pago. 3) Implementar polling activo en página de retorno: si ?status=approved detectado, confirmar venta inmediata sin depender de webhook. 4) Agregar elemento de confianza visible en pantalla de checkout (ícono candado, 'pago seguro', garantía) para reducir abandono por desconfianza.",
     "archivo": "checkout.html",
