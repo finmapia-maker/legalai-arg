@@ -1,36 +1,42 @@
 {
-  "fecha": "2026-12-20T15:58:55.034Z",
+  "fecha": "2026-12-21T20:05:51.518Z",
   "periodo_48h": {
-    "visitas": 13,
-    "clics": 39,
-    "ventas": 0,
-    "tasa_conv": "0.0%",
-    "total_ars": 0,
-    "total_eventos": 143,
+    "visitas": 23,
+    "clics": 47,
+    "ventas": 2,
+    "tasa_conv": "4.3%",
+    "total_ars": 18400,
+    "total_eventos": 191,
     "por_fuente": {
-      "google_ads": {
-        "visitas": 9,
-        "clics": 38,
+      "DIRECTO": {
+        "visitas": 11,
+        "clics": 0,
         "ventas": 0,
         "total_ars": 0
       },
-      "DIRECTO": {
-        "visitas": 4,
-        "clics": 1,
+      "google_ads": {
+        "visitas": 12,
+        "clics": 45,
         "ventas": 0,
         "total_ars": 0
       },
       "directo": {
         "visitas": 0,
-        "clics": 0,
-        "ventas": 0,
-        "total_ars": 0
+        "clics": 2,
+        "ventas": 2,
+        "total_ars": 18400
       }
     },
     "top_documentos": [
       {
+        "documento": "Documento legal: Contrato de alquiler temporario turístico",
+        "eventos": 4,
+        "ventas": 2,
+        "total_ars": 18400
+      },
+      {
         "documento": "index",
-        "eventos": 68,
+        "eventos": 83,
         "ventas": 0,
         "total_ars": 0
       },
@@ -42,133 +48,42 @@
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 17,
+        "eventos": 18,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler temporario turístico",
-        "eventos": 2,
+        "eventos": 18,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "planes",
-        "eventos": 1,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de compraventa de inmueble",
-        "eventos": 1,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "MercadoPago webhook sin payment_id",
-        "eventos": 1,
+        "eventos": 6,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Notificación MercadoPago",
-        "eventos": 1,
+        "eventos": 6,
         "ventas": 0,
         "total_ars": 0
       },
       {
-        "documento": "Contrato de alquiler de local comercial",
-        "eventos": 1,
-        "ventas": 0,
-        "total_ars": 0
-      }
-    ],
-    "ultimas_conversiones": []
-  },
-  "periodo_7d": {
-    "visitas": 56,
-    "clics": 204,
-    "ventas": 1,
-    "tasa_conv": "0.5%",
-    "total_ars": 9200,
-    "total_eventos": 723,
-    "por_fuente": {
-      "google_ads": {
-        "visitas": 35,
-        "clics": 198,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      "DIRECTO": {
-        "visitas": 21,
-        "clics": 5,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      "directo": {
-        "visitas": 0,
-        "clics": 1,
-        "ventas": 1,
-        "total_ars": 9200
-      }
-    },
-    "top_documentos": [
-      {
-        "documento": "Documento legal: Contrato de alquiler de vivienda",
+        "documento": "Contrato de compraventa de inmueble",
         "eventos": 2,
-        "ventas": 1,
-        "total_ars": 9200
-      },
-      {
-        "documento": "index",
-        "eventos": 331,
         "ventas": 0,
         "total_ars": 0
       },
       {
-        "documento": "contrato-alquiler",
-        "eventos": 245,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler de vivienda",
-        "eventos": 90,
+        "documento": "Error al verificar pago MercadoPago",
+        "eventos": 2,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de local comercial",
-        "eventos": 15,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Notificación MercadoPago",
-        "eventos": 11,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "planes",
-        "eventos": 8,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler temporario turístico",
-        "eventos": 8,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de compraventa de inmueble",
-        "eventos": 7,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "MercadoPago webhook sin payment_id",
         "eventos": 1,
         "ventas": 0,
         "total_ars": 0
@@ -176,19 +91,19 @@
     ],
     "ultimas_conversiones": [
       {
-        "id": "SALE-194104256029",
-        "date": "2026-12-14T12:17:12.000-04:00",
+        "id": "SALE-195399001055",
+        "date": "2026-12-20T20:09:53.000-04:00",
         "type": "payment_approved",
-        "product": "Documento legal: Contrato de alquiler de vivienda",
+        "product": "Documento legal: Contrato de alquiler temporario turístico",
         "category": "mercadopago",
         "amount": 9200,
         "currency": "ARS",
         "amount_ars": 9200,
         "payment_method": "MercadoPago",
-        "payment_id": "194104256029",
-        "order_id": "doc_sess_1797264939721",
+        "payment_id": "195399001055",
+        "order_id": "doc_sess_1797811773176",
         "status": "approved",
-        "customer": "analiaviega@gmail.com",
+        "customer": "patricia.ines.rosas@gmail.com",
         "affiliate": "",
         "affiliate_source": "",
         "commission_amount": 0,
@@ -200,68 +115,50 @@
         "error_tipo": "",
         "error_detalle": "",
         "raw": {
-          "id": "SALE-194104256029",
-          "payment_id": "194104256029",
-          "order_id": "doc_sess_1797264939721",
+          "id": "SALE-195399001055",
+          "payment_id": "195399001055",
+          "order_id": "doc_sess_1797811773176",
           "type": "payment_approved",
-          "product": "Documento legal: Contrato de alquiler de vivienda",
+          "product": "Documento legal: Contrato de alquiler temporario turístico",
           "category": "mercadopago",
           "amount": 9200,
           "amount_ars": 9200,
           "currency": "ARS",
           "payment_method": "MercadoPago",
           "status": "approved",
-          "customer": "analiaviega@gmail.com",
+          "customer": "patricia.ines.rosas@gmail.com",
           "affiliate": "",
-          "date": "2026-12-14T12:17:12.000-04:00",
+          "date": "2026-12-20T20:09:53.000-04:00",
           "raw": {
             "source": "webhook",
-            "paymentId": "194104256029",
-            "externalRef": "doc_sess_1797264939721",
+            "paymentId": "195399001055",
+            "externalRef": "doc_sess_1797811773176",
             "payment_status": "approved",
-            "approved_at": "2026-12-14T12:17:12.000-04:00",
+            "approved_at": "2026-12-20T20:09:53.000-04:00",
             "preference_id": "",
             "mp": {
               "accounts_info": null,
               "acquirer_reconciliation": [],
               "additional_info": {
-                "ip_address": "186.22.253.133",
+                "ip_address": "186.122.10.189",
                 "items": [
                   {
+                    "category_id": "others",
+                    "description": "-",
                     "quantity": "1",
-                    "title": "Documento legal: Contrato de alquiler de vivienda",
+                    "title": "Documento legal: Contrato de alquiler temporario turístico",
                     "unit_price": "9200"
                   }
                 ],
                 "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
               },
-              "authorization_code": "389077",
+              "authorization_code": null,
               "binary_mode": false,
               "brand_id": null,
               "build_version": "3.193.0-rc-1",
               "call_for_authorize_id": null,
               "captured": true,
-              "card": {
-                "bin": "52585503",
-                "cardholder": {
-                  "identification": {
-                    "number": "32533548",
-                    "type": "DNI"
-                  },
-                  "name": "ANALIA ARCE"
-                },
-                "country": "ARG",
-                "date_created": "2026-12-14T12:17:09.000-04:00",
-                "date_last_updated": "2026-12-14T12:17:09.000-04:00",
-                "expiration_month": null,
-                "expiration_year": null,
-                "first_six_digits": "525855",
-                "id": "9209420197",
-                "last_four_digits": "9864",
-                "tags": [
-                  "prepaid"
-                ]
-              },
+              "card": {},
               "charges_details": [
                 {
                   "accounts": {
@@ -274,10 +171,10 @@
                   },
                   "base_amount": 9200,
                   "client_id": 0,
-                  "date_created": "2026-12-14T12:17:09.000-04:00",
-                  "external_charge_id": "01M9TNFYA3FTEYXWHHPJ50AXKE",
-                  "id": "194104256029-001",
-                  "last_updated": "2026-12-14T12:17:09.000-04:00",
+                  "date_created": "2026-12-20T20:09:52.000-04:00",
+                  "external_charge_id": "01MAAYXV1HHKCJNXAAGPSNMFSM",
+                  "id": "195399001055-001",
+                  "last_updated": "2026-12-20T20:09:52.000-04:00",
                   "metadata": {
                     "reason": "",
                     "source": "proc-svc-charges",
@@ -289,12 +186,41 @@
                   "reserve_id": null,
                   "type": "fee",
                   "update_charges": []
+                },
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 460,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T20:09:52.000-04:00",
+                  "external_charge_id": "01MAAYXV1HW77391CC4Q9ZFC0J",
+                  "id": "195399001055-002",
+                  "last_updated": "2026-12-20T20:09:52.000-04:00",
+                  "metadata": {
+                    "mov_detail": "tax_withholding_collector",
+                    "mov_financial_entity": "iibb_tucuman",
+                    "mov_type": "expense",
+                    "source": "proc-svc-charges",
+                    "source_detail": "iibb_payments_tucuman_charge"
+                  },
+                  "name": "tax_withholding_collector-iibb_tucuman",
+                  "rate": 5,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "tax",
+                  "update_charges": []
                 }
               ],
               "charges_execution_info": {
                 "internal_execution": {
-                  "date": "2026-12-14T12:17:09.454-04:00",
-                  "execution_id": "01M9TNFY9H8Z760BD366GNR976"
+                  "date": "2026-12-20T20:09:52.959-04:00",
+                  "execution_id": "01MAAYXV10RA6CE5V7XF8A2MV5"
                 }
               },
               "collector_id": 616777369,
@@ -302,14 +228,14 @@
               "counter_currency": null,
               "coupon_amount": 0,
               "currency_id": "ARS",
-              "date_approved": "2026-12-14T12:17:12.000-04:00",
-              "date_created": "2026-12-14T12:17:09.000-04:00",
-              "date_last_updated": "2026-12-14T12:17:12.000-04:00",
+              "date_approved": "2026-12-20T20:09:53.000-04:00",
+              "date_created": "2026-12-20T20:09:52.000-04:00",
+              "date_last_updated": "2026-12-20T20:09:53.000-04:00",
               "date_of_expiration": null,
               "deduction_schema": null,
-              "description": "Documento legal: Contrato de alquiler de vivienda",
+              "description": "Documento legal: Contrato de alquiler temporario turístico",
               "differential_pricing_id": null,
-              "external_reference": "doc_sess_1797264939721",
+              "external_reference": "doc_sess_1797811773176",
               "fee_details": [
                 {
                   "amount": 165.6,
@@ -318,45 +244,45 @@
                 }
               ],
               "financing_group": null,
-              "id": 194104256029,
-              "idempotency_key": "idempotencyKeyPostPay_2bdf950c-49d6-411b-b256-58d940ce92d0master3aa490b045fb117eac0f8813ce45d608_536647448220284",
+              "id": 195399001055,
+              "idempotency_key": "idempotencyKeyPostPay_0681681e958a346ed764a65d351bd89d2b7619e7efcbc4f64287c11d45deddb4_536647448220284",
               "installments": 1,
               "integrator_id": null,
-              "issuer_id": "12817",
+              "issuer_id": "2005",
               "live_mode": true,
               "marketplace_owner": null,
               "merchant_account_id": null,
               "merchant_number": null,
               "metadata": {
-                "gclid": "Cj0KCQiAxP7YBhDGARIsAGY43cObEib1iseJhmp-fTOiXUvX5BlqKu6h6FXjju_hE2ekljHHgRGxH2IaArhQEALw_wcB",
+                "gclid": "Cj0KCQiAlp7ZBhCRARIsANkTOwI9Kdq8kTZQQucbliw04TLiSXhRf3_QSH5LYE9L2oR37B8Bj_KV8ugaAn4QEALw_wcB",
                 "legalai_tipo": "doc",
                 "utm_cmp": "",
                 "utm_med": "",
-                "legalai_external_ref": "doc_sess_1797264939721",
-                "titulo": "Contrato de alquiler de vivienda",
+                "legalai_external_ref": "doc_sess_1797811773176",
+                "titulo": "Contrato de alquiler temporario turístico",
                 "origen": "index",
                 "utm_src": "",
                 "device": "Mobile",
-                "dolar_rate": "1666.1",
+                "dolar_rate": "1661.3",
                 "legalai_ref": "",
                 "utm_cnt": ""
               },
-              "money_release_date": "2027-01-18T12:17:12.000-04:00",
+              "money_release_date": "2027-01-24T20:09:53.000-04:00",
               "money_release_schema": null,
               "money_release_status": "pending",
-              "notification_url": "https://legalai-worker.finmap-ia.workers.dev/mp/webhook",
+              "notification_url": null,
               "operation_type": "regular_payment",
               "order": {
-                "id": "47013968868",
+                "id": "47182612419",
                 "type": "mercadopago"
               },
               "payer": {
-                "email": "analiaviega@gmail.com",
+                "email": "patricia.ines.rosas@gmail.com",
                 "entity_type": null,
                 "first_name": null,
-                "id": "97285275",
+                "id": "1918445203",
                 "identification": {
-                  "number": "27325335489",
+                  "number": "27240592482",
                   "type": "CUIT"
                 },
                 "last_name": null,
@@ -369,17 +295,12 @@
                 "type": null
               },
               "payment_method": {
-                "data": {
-                  "routing_data": {
-                    "merchant_account_id": "1052"
-                  }
-                },
-                "id": "master",
-                "issuer_id": "12817",
-                "type": "prepaid_card"
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
               },
-              "payment_method_id": "master",
-              "payment_type_id": "prepaid_card",
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
               "platform_id": null,
               "point_of_interaction": {
                 "application_data": {
@@ -393,18 +314,17 @@
                   "unit": "online_payments"
                 },
                 "location": {
-                  "source": "Payer",
-                  "state_id": "AR-B"
+                  "source": "Collector",
+                  "state_id": "NN"
                 },
                 "references": [
                   {
-                    "id": "616777369-f6bac450-add0-43d9-ba15-87c63355cc5c",
-                    "type": "PREFERENCE"
+                    "id": "ORD01MAAYXTHBFSWBCTH6KDR2ZYQX",
+                    "type": "ORDER_MP"
                   }
                 ],
                 "transaction_data": {
-                  "e2e_id": null,
-                  "ticket_id": "65384220571_77757573793b377f7737_P"
+                  "e2e_id": null
                 },
                 "type": "CHECKOUT"
               },
@@ -419,7 +339,7 @@
               },
               "shipping_amount": 0,
               "sponsor_id": null,
-              "statement_descriptor": "MERPAGO*LEGALAI",
+              "statement_descriptor": null,
               "status": "approved",
               "status_detail": "accredited",
               "store_id": null,
@@ -432,8 +352,919 @@
                 "acquirer_reference": null,
                 "external_resource_url": null,
                 "financial_institution": null,
-                "installment_amount": 9200,
-                "net_received_amount": 9034.4,
+                "installment_amount": 0,
+                "net_received_amount": 8574.4,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9200
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "SALE-196534490622",
+        "date": "2026-12-20T19:18:40.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler temporario turístico",
+        "category": "mercadopago",
+        "amount": 9200,
+        "currency": "ARS",
+        "amount_ars": 9200,
+        "payment_method": "MercadoPago",
+        "payment_id": "196534490622",
+        "order_id": "doc_sess_1797808675346",
+        "status": "approved",
+        "customer": "patricia.ines.rosas@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-196534490622",
+          "payment_id": "196534490622",
+          "order_id": "doc_sess_1797808675346",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler temporario turístico",
+          "category": "mercadopago",
+          "amount": 9200,
+          "amount_ars": 9200,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "patricia.ines.rosas@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-20T19:18:40.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "196534490622",
+            "externalRef": "doc_sess_1797808675346",
+            "payment_status": "approved",
+            "approved_at": "2026-12-20T19:18:40.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.122.10.189",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler temporario turístico",
+                    "unit_price": "9200"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.193.0-rc-1",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 165.6,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T19:18:40.000-04:00",
+                  "external_charge_id": "01MAAW027V3876DVVSEQW9K8KA",
+                  "id": "196534490622-001",
+                  "last_updated": "2026-12-20T19:18:40.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                },
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 460,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T19:18:40.000-04:00",
+                  "external_charge_id": "01MAAW027VVWACC0MVZSHHBZXH",
+                  "id": "196534490622-002",
+                  "last_updated": "2026-12-20T19:18:40.000-04:00",
+                  "metadata": {
+                    "mov_detail": "tax_withholding_collector",
+                    "mov_financial_entity": "iibb_tucuman",
+                    "mov_type": "expense",
+                    "source": "proc-svc-charges",
+                    "source_detail": "iibb_payments_tucuman_charge"
+                  },
+                  "name": "tax_withholding_collector-iibb_tucuman",
+                  "rate": 5,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "tax",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-20T19:18:40.135-04:00",
+                  "execution_id": "01MAAW0276X8JSMRT71RB264PX"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-20T19:18:40.000-04:00",
+              "date_created": "2026-12-20T19:18:40.000-04:00",
+              "date_last_updated": "2026-12-20T19:18:41.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler temporario turístico",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1797808675346",
+              "fee_details": [
+                {
+                  "amount": 165.6,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 196534490622,
+              "idempotency_key": "idempotencyKeyPostPay_f305e68f5e2f812a69bc33a0ca4889f6b84c6d0e8b1adaf2ff08540651e99630_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "Cj0KCQiAlp7ZBhCRARIsANkTOwI9Kdq8kTZQQucbliw04TLiSXhRf3_QSH5LYE9L2oR37B8Bj_KV8ugaAn4QEALw_wcB",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1797808675346",
+                "titulo": "Contrato de alquiler temporario turístico",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1661.3",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-01-24T19:18:40.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47181068713",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "patricia.ines.rosas@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "1918445203",
+                "identification": {
+                  "number": "27240592482",
+                  "type": "CUIT"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MAAW01Q2AKSFG09BC2WG7KVR",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9200,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 8574.4,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9200
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "periodo_7d": {
+    "visitas": 61,
+    "clics": 192,
+    "ventas": 2,
+    "tasa_conv": "1.0%",
+    "total_ars": 18400,
+    "total_eventos": 712,
+    "por_fuente": {
+      "DIRECTO": {
+        "visitas": 24,
+        "clics": 4,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      "google_ads": {
+        "visitas": 37,
+        "clics": 186,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      "directo": {
+        "visitas": 0,
+        "clics": 2,
+        "ventas": 2,
+        "total_ars": 18400
+      }
+    },
+    "top_documentos": [
+      {
+        "documento": "Documento legal: Contrato de alquiler temporario turístico",
+        "eventos": 4,
+        "ventas": 2,
+        "total_ars": 18400
+      },
+      {
+        "documento": "index",
+        "eventos": 320,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "contrato-alquiler",
+        "eventos": 241,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler de vivienda",
+        "eventos": 73,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler temporario turístico",
+        "eventos": 24,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler de local comercial",
+        "eventos": 13,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Notificación MercadoPago",
+        "eventos": 13,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "planes",
+        "eventos": 10,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de compraventa de inmueble",
+        "eventos": 8,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Error al verificar pago MercadoPago",
+        "eventos": 2,
+        "ventas": 0,
+        "total_ars": 0
+      }
+    ],
+    "ultimas_conversiones": [
+      {
+        "id": "SALE-195399001055",
+        "date": "2026-12-20T20:09:53.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler temporario turístico",
+        "category": "mercadopago",
+        "amount": 9200,
+        "currency": "ARS",
+        "amount_ars": 9200,
+        "payment_method": "MercadoPago",
+        "payment_id": "195399001055",
+        "order_id": "doc_sess_1797811773176",
+        "status": "approved",
+        "customer": "patricia.ines.rosas@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-195399001055",
+          "payment_id": "195399001055",
+          "order_id": "doc_sess_1797811773176",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler temporario turístico",
+          "category": "mercadopago",
+          "amount": 9200,
+          "amount_ars": 9200,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "patricia.ines.rosas@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-20T20:09:53.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "195399001055",
+            "externalRef": "doc_sess_1797811773176",
+            "payment_status": "approved",
+            "approved_at": "2026-12-20T20:09:53.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.122.10.189",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler temporario turístico",
+                    "unit_price": "9200"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.193.0-rc-1",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 165.6,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T20:09:52.000-04:00",
+                  "external_charge_id": "01MAAYXV1HHKCJNXAAGPSNMFSM",
+                  "id": "195399001055-001",
+                  "last_updated": "2026-12-20T20:09:52.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                },
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 460,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T20:09:52.000-04:00",
+                  "external_charge_id": "01MAAYXV1HW77391CC4Q9ZFC0J",
+                  "id": "195399001055-002",
+                  "last_updated": "2026-12-20T20:09:52.000-04:00",
+                  "metadata": {
+                    "mov_detail": "tax_withholding_collector",
+                    "mov_financial_entity": "iibb_tucuman",
+                    "mov_type": "expense",
+                    "source": "proc-svc-charges",
+                    "source_detail": "iibb_payments_tucuman_charge"
+                  },
+                  "name": "tax_withholding_collector-iibb_tucuman",
+                  "rate": 5,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "tax",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-20T20:09:52.959-04:00",
+                  "execution_id": "01MAAYXV10RA6CE5V7XF8A2MV5"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-20T20:09:53.000-04:00",
+              "date_created": "2026-12-20T20:09:52.000-04:00",
+              "date_last_updated": "2026-12-20T20:09:53.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler temporario turístico",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1797811773176",
+              "fee_details": [
+                {
+                  "amount": 165.6,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 195399001055,
+              "idempotency_key": "idempotencyKeyPostPay_0681681e958a346ed764a65d351bd89d2b7619e7efcbc4f64287c11d45deddb4_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "Cj0KCQiAlp7ZBhCRARIsANkTOwI9Kdq8kTZQQucbliw04TLiSXhRf3_QSH5LYE9L2oR37B8Bj_KV8ugaAn4QEALw_wcB",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1797811773176",
+                "titulo": "Contrato de alquiler temporario turístico",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1661.3",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-01-24T20:09:53.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47182612419",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "patricia.ines.rosas@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "1918445203",
+                "identification": {
+                  "number": "27240592482",
+                  "type": "CUIT"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MAAYXTHBFSWBCTH6KDR2ZYQX",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9200,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 8574.4,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9200
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "SALE-196534490622",
+        "date": "2026-12-20T19:18:40.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler temporario turístico",
+        "category": "mercadopago",
+        "amount": 9200,
+        "currency": "ARS",
+        "amount_ars": 9200,
+        "payment_method": "MercadoPago",
+        "payment_id": "196534490622",
+        "order_id": "doc_sess_1797808675346",
+        "status": "approved",
+        "customer": "patricia.ines.rosas@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-196534490622",
+          "payment_id": "196534490622",
+          "order_id": "doc_sess_1797808675346",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler temporario turístico",
+          "category": "mercadopago",
+          "amount": 9200,
+          "amount_ars": 9200,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "patricia.ines.rosas@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-20T19:18:40.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "196534490622",
+            "externalRef": "doc_sess_1797808675346",
+            "payment_status": "approved",
+            "approved_at": "2026-12-20T19:18:40.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.122.10.189",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler temporario turístico",
+                    "unit_price": "9200"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.193.0-rc-1",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 165.6,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T19:18:40.000-04:00",
+                  "external_charge_id": "01MAAW027V3876DVVSEQW9K8KA",
+                  "id": "196534490622-001",
+                  "last_updated": "2026-12-20T19:18:40.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                },
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 460,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-20T19:18:40.000-04:00",
+                  "external_charge_id": "01MAAW027VVWACC0MVZSHHBZXH",
+                  "id": "196534490622-002",
+                  "last_updated": "2026-12-20T19:18:40.000-04:00",
+                  "metadata": {
+                    "mov_detail": "tax_withholding_collector",
+                    "mov_financial_entity": "iibb_tucuman",
+                    "mov_type": "expense",
+                    "source": "proc-svc-charges",
+                    "source_detail": "iibb_payments_tucuman_charge"
+                  },
+                  "name": "tax_withholding_collector-iibb_tucuman",
+                  "rate": 5,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "tax",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-20T19:18:40.135-04:00",
+                  "execution_id": "01MAAW0276X8JSMRT71RB264PX"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-20T19:18:40.000-04:00",
+              "date_created": "2026-12-20T19:18:40.000-04:00",
+              "date_last_updated": "2026-12-20T19:18:41.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler temporario turístico",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1797808675346",
+              "fee_details": [
+                {
+                  "amount": 165.6,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 196534490622,
+              "idempotency_key": "idempotencyKeyPostPay_f305e68f5e2f812a69bc33a0ca4889f6b84c6d0e8b1adaf2ff08540651e99630_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "Cj0KCQiAlp7ZBhCRARIsANkTOwI9Kdq8kTZQQucbliw04TLiSXhRf3_QSH5LYE9L2oR37B8Bj_KV8ugaAn4QEALw_wcB",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1797808675346",
+                "titulo": "Contrato de alquiler temporario turístico",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1661.3",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-01-24T19:18:40.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47181068713",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "patricia.ines.rosas@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "1918445203",
+                "identification": {
+                  "number": "27240592482",
+                  "type": "CUIT"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MAAW01Q2AKSFG09BC2WG7KVR",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9200,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 8574.4,
                 "overpaid_amount": 0,
                 "payable_deferral_period": null,
                 "payment_method_reference_id": null,
@@ -446,63 +1277,73 @@
     ]
   },
   "embudo_eventos": {
-    "ads_landing_view": 46,
-    "scroll_25pct": 13,
-    "page_view": 13,
-    "doc_selected": 7,
-    "scroll_50pct": 13,
-    "cta_generador": 13,
-    "click_residencial": 5,
-    "scroll_75pct": 17,
-    "form_first_input": 4,
-    "preview_live_ok": 5,
-    "inicio_formulario": 4,
+    "page_view": 23,
+    "scroll_75pct": 16,
+    "scroll_50pct": 15,
+    "inicio_formulario": 3,
+    "scroll_25pct": 21,
+    "cta_generador": 14,
+    "ads_landing_view": 47,
+    "click_residencial": 3,
+    "doc_selected": 9,
+    "preview_live_ok": 6,
     "cta_doc_inline": 1,
-    "error": 1,
-    "payment_webhook_received": 1
+    "click_comercial": 1,
+    "payment_webhook_received": 6,
+    "server_document_generation_failed": 2,
+    "backup_email_error": 2,
+    "server_document_generated": 2,
+    "stored_pdf_saved": 2,
+    "server_document_generation_started": 2,
+    "payment_approved": 2,
+    "error": 2,
+    "mp_preference_ok": 2,
+    "checkout_start": 2,
+    "click_pagar": 3,
+    "form_first_input": 5
   },
-  "total_eventos": 143,
+  "total_eventos": 191,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 13,
+      "count": 23,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 13,
-      "drop_pct": 0
+      "count": 14,
+      "drop_pct": 39
     },
     {
       "label": "Inicio formulario",
       "count": 8,
-      "drop_pct": 38
+      "drop_pct": 43
     },
     {
       "label": "Preview live OK",
-      "count": 5,
-      "drop_pct": 38
+      "count": 6,
+      "drop_pct": 25
     },
     {
       "label": "Pago iniciado",
-      "count": 0,
-      "drop_pct": 100
+      "count": 5,
+      "drop_pct": 17
     },
     {
       "label": "Venta confirmada",
-      "count": 0,
-      "drop_pct": 0
+      "count": 2,
+      "drop_pct": 60
     }
   ],
   "funnel_plan": [
     {
       "label": "Visitas planes",
-      "count": 1,
+      "count": 6,
       "drop_pct": 0
     },
     {
       "label": "Click plan",
-      "count": 1,
+      "count": 6,
       "drop_pct": 0
     },
     {
@@ -519,33 +1360,33 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 53,
+      "count": 58,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 13,
-      "drop_pct": 75
+      "count": 14,
+      "drop_pct": 76
     },
     {
       "label": "Ads inicio formulario",
       "count": 9,
-      "drop_pct": 31
+      "drop_pct": 36
     },
     {
       "label": "Ads preview OK",
-      "count": 5,
-      "drop_pct": 44
+      "count": 6,
+      "drop_pct": 33
     },
     {
       "label": "Ads inicio pago",
-      "count": 0,
-      "drop_pct": 100
+      "count": 3,
+      "drop_pct": 50
     },
     {
       "label": "Ads vuelta sin pago",
       "count": 0,
-      "drop_pct": 0
+      "drop_pct": 100
     },
     {
       "label": "Ads venta",
@@ -558,23 +1399,23 @@
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
-    "form_first_input": 4,
-    "doc_selected": 7
+    "form_first_input": 5,
+    "doc_selected": 9
   },
   "cuello_botella": {
-    "funnel": "doc",
-    "etapa": "Pago iniciado",
+    "funnel": "planes",
+    "etapa": "Pago plan iniciado",
     "drop_pct": 100,
     "count": 0
   },
   "diagnostico": {
     "problemas": [
-      "Google Ads: 9 formulario(s) iniciados sin pago → revisar confianza, precio visible o fricción de formulario.",
-      "Muchos clics sin ventas → problema probable en precio, checkout o confianza.",
-      "Tasa de conv muy baja (0.0%) → revisar copy, precio o flujo de pago",
-      "Fuente \"google_ads\": 38 clics y 0 ventas → landing o segmentación"
+      "Fuente \"google_ads\": 45 clics y 0 ventas → landing o segmentación"
     ],
-    "oportunidades": [],
+    "oportunidades": [
+      "2 venta(s) confirmada(s) en 48h → analizar fuente/documento y escalar lo que convirtió.",
+      "Fuente más rentable: \"directo\" (2 ventas)"
+    ],
     "estado": "PROBLEMA"
   }
 }
