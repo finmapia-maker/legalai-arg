@@ -1,22 +1,22 @@
 {
-  "fecha": "2026-12-21T20:05:51.518Z",
+  "fecha": "2026-12-22T17:52:22.137Z",
   "periodo_48h": {
-    "visitas": 23,
+    "visitas": 22,
     "clics": 47,
     "ventas": 2,
     "tasa_conv": "4.3%",
     "total_ars": 18400,
-    "total_eventos": 191,
+    "total_eventos": 207,
     "por_fuente": {
-      "DIRECTO": {
-        "visitas": 11,
-        "clics": 0,
+      "google_ads": {
+        "visitas": 10,
+        "clics": 45,
         "ventas": 0,
         "total_ars": 0
       },
-      "google_ads": {
+      "DIRECTO": {
         "visitas": 12,
-        "clics": 45,
+        "clics": 0,
         "ventas": 0,
         "total_ars": 0
       },
@@ -36,19 +36,13 @@
       },
       {
         "documento": "index",
-        "eventos": 83,
+        "eventos": 89,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 51,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler de vivienda",
-        "eventos": 18,
+        "eventos": 63,
         "ventas": 0,
         "total_ars": 0
       },
@@ -59,8 +53,14 @@
         "total_ars": 0
       },
       {
+        "documento": "Contrato de alquiler de vivienda",
+        "eventos": 15,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
         "documento": "planes",
-        "eventos": 6,
+        "eventos": 7,
         "ventas": 0,
         "total_ars": 0
       },
@@ -639,22 +639,22 @@
     ]
   },
   "periodo_7d": {
-    "visitas": 61,
-    "clics": 192,
+    "visitas": 60,
+    "clics": 186,
     "ventas": 2,
-    "tasa_conv": "1.0%",
+    "tasa_conv": "1.1%",
     "total_ars": 18400,
-    "total_eventos": 712,
+    "total_eventos": 703,
     "por_fuente": {
-      "DIRECTO": {
-        "visitas": 24,
-        "clics": 4,
+      "google_ads": {
+        "visitas": 33,
+        "clics": 180,
         "ventas": 0,
         "total_ars": 0
       },
-      "google_ads": {
-        "visitas": 37,
-        "clics": 186,
+      "DIRECTO": {
+        "visitas": 27,
+        "clics": 4,
         "ventas": 0,
         "total_ars": 0
       },
@@ -674,31 +674,25 @@
       },
       {
         "documento": "index",
-        "eventos": 320,
+        "eventos": 315,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 241,
+        "eventos": 243,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 73,
+        "eventos": 68,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler temporario turístico",
         "eventos": 24,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler de local comercial",
-        "eventos": 13,
         "ventas": 0,
         "total_ars": 0
       },
@@ -710,7 +704,13 @@
       },
       {
         "documento": "planes",
-        "eventos": 10,
+        "eventos": 11,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler de local comercial",
+        "eventos": 11,
         "ventas": 0,
         "total_ars": 0
       },
@@ -1277,18 +1277,21 @@
     ]
   },
   "embudo_eventos": {
-    "page_view": 23,
-    "scroll_75pct": 16,
-    "scroll_50pct": 15,
-    "inicio_formulario": 3,
-    "scroll_25pct": 21,
-    "cta_generador": 14,
-    "ads_landing_view": 47,
-    "click_residencial": 3,
-    "doc_selected": 9,
+    "ads_landing_view": 58,
+    "scroll_50pct": 19,
+    "page_view": 22,
+    "scroll_75pct": 18,
+    "scroll_25pct": 20,
+    "cta_generador": 16,
+    "form_first_input": 5,
     "preview_live_ok": 6,
+    "click_temporario": 1,
+    "click_comercial": 2,
+    "frontend_error": 1,
+    "inicio_formulario": 3,
+    "click_residencial": 2,
+    "doc_selected": 6,
     "cta_doc_inline": 1,
-    "click_comercial": 1,
     "payment_webhook_received": 6,
     "server_document_generation_failed": 2,
     "backup_email_error": 2,
@@ -1299,25 +1302,24 @@
     "error": 2,
     "mp_preference_ok": 2,
     "checkout_start": 2,
-    "click_pagar": 3,
-    "form_first_input": 5
+    "click_pagar": 3
   },
-  "total_eventos": 191,
+  "total_eventos": 207,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 23,
+      "count": 22,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 14,
-      "drop_pct": 39
+      "count": 12,
+      "drop_pct": 45
     },
     {
       "label": "Inicio formulario",
       "count": 8,
-      "drop_pct": 43
+      "drop_pct": 33
     },
     {
       "label": "Preview live OK",
@@ -1338,12 +1340,12 @@
   "funnel_plan": [
     {
       "label": "Visitas planes",
-      "count": 6,
+      "count": 7,
       "drop_pct": 0
     },
     {
       "label": "Click plan",
-      "count": 6,
+      "count": 7,
       "drop_pct": 0
     },
     {
@@ -1360,18 +1362,18 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 58,
+      "count": 64,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 14,
-      "drop_pct": 76
+      "count": 12,
+      "drop_pct": 81
     },
     {
       "label": "Ads inicio formulario",
       "count": 9,
-      "drop_pct": 36
+      "drop_pct": 25
     },
     {
       "label": "Ads preview OK",
@@ -1395,12 +1397,12 @@
     }
   ],
   "alertas_tracking": {
-    "frontend_errors": 0,
+    "frontend_errors": 1,
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
     "form_first_input": 5,
-    "doc_selected": 9
+    "doc_selected": 6
   },
   "cuello_botella": {
     "funnel": "planes",
@@ -1410,6 +1412,7 @@
   },
   "diagnostico": {
     "problemas": [
+      "Errores frontend detectados: 1 → revisar consola/compatibilidad mobile.",
       "Fuente \"google_ads\": 45 clics y 0 ventas → landing o segmentación"
     ],
     "oportunidades": [
