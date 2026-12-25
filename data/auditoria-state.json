@@ -446,10 +446,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-24T17:34:59.768Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Pago iniciado → Venta confirmada",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-25T17:30:30.107Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "Revertir preselección de documento en Ads (no mejoró). Foco en el paso crítico: entre preview OK (4 usuarios) y pago iniciado (1) hay 75% de drop. Revisar si el botón de pago en pantalla de preview está visible, funcional y no bloqueado por el error frontend detectado. Corregir el error de consola activo (frontend_errors:1) que puede estar bloqueando el CTA de pago en mobile. Agregar log de evento en click del botón de pago para confirmar si el click ocurre pero el redirect falla.",
     "archivo": "checkout.html",
