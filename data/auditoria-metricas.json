@@ -1,22 +1,22 @@
 {
-  "fecha": "2026-12-26T16:47:01.735Z",
+  "fecha": "2026-12-27T17:17:20.017Z",
   "periodo_48h": {
-    "visitas": 14,
-    "clics": 32,
+    "visitas": 16,
+    "clics": 26,
     "ventas": 0,
     "tasa_conv": "0.0%",
     "total_ars": 0,
-    "total_eventos": 121,
+    "total_eventos": 129,
     "por_fuente": {
       "google_ads": {
-        "visitas": 9,
-        "clics": 31,
+        "visitas": 10,
+        "clics": 26,
         "ventas": 0,
         "total_ars": 0
       },
       "DIRECTO": {
-        "visitas": 5,
-        "clics": 1,
+        "visitas": 6,
+        "clics": 0,
         "ventas": 0,
         "total_ars": 0
       }
@@ -24,30 +24,24 @@
     "top_documentos": [
       {
         "documento": "index",
-        "eventos": 70,
+        "eventos": 78,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 32,
+        "eventos": 37,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 10,
+        "eventos": 8,
         "ventas": 0,
         "total_ars": 0
       },
       {
-        "documento": "Contrato de alquiler de local comercial",
-        "eventos": 3,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de compraventa de inmueble",
+        "documento": "Contrato de alquiler temporario turístico",
         "eventos": 2,
         "ventas": 0,
         "total_ars": 0
@@ -59,7 +53,7 @@
         "total_ars": 0
       },
       {
-        "documento": "Contrato de alquiler temporario turístico",
+        "documento": "Contrato de compraventa de inmueble",
         "eventos": 2,
         "ventas": 0,
         "total_ars": 0
@@ -68,22 +62,22 @@
     "ultimas_conversiones": []
   },
   "periodo_7d": {
-    "visitas": 57,
-    "clics": 137,
+    "visitas": 55,
+    "clics": 127,
     "ventas": 2,
-    "tasa_conv": "1.5%",
+    "tasa_conv": "1.6%",
     "total_ars": 18400,
-    "total_eventos": 541,
+    "total_eventos": 527,
     "por_fuente": {
       "google_ads": {
-        "visitas": 33,
-        "clics": 133,
+        "visitas": 31,
+        "clics": 124,
         "ventas": 0,
         "total_ars": 0
       },
       "DIRECTO": {
         "visitas": 24,
-        "clics": 2,
+        "clics": 1,
         "ventas": 0,
         "total_ars": 0
       },
@@ -103,25 +97,25 @@
       },
       {
         "documento": "index",
-        "eventos": 260,
+        "eventos": 255,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 175,
+        "eventos": 172,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 53,
+        "eventos": 45,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler temporario turístico",
-        "eventos": 20,
+        "eventos": 22,
         "ventas": 0,
         "total_ars": 0
       },
@@ -706,52 +700,48 @@
     ]
   },
   "embudo_eventos": {
-    "scroll_75pct": 15,
-    "inicio_formulario": 4,
-    "scroll_50pct": 17,
-    "page_view": 14,
-    "ads_landing_view": 30,
-    "cta_generador": 13,
-    "scroll_25pct": 13,
-    "doc_selected": 4,
+    "ads_landing_view": 37,
+    "scroll_75pct": 14,
     "cta_doc_inline": 2,
-    "preview_live_ok": 5,
-    "click_residencial": 1,
-    "click_pagar": 1,
-    "form_first_input": 1,
-    "click_comercial": 1
+    "scroll_25pct": 18,
+    "cta_generador": 14,
+    "scroll_50pct": 18,
+    "page_view": 16,
+    "preview_live_ok": 3,
+    "inicio_formulario": 3,
+    "doc_selected": 4
   },
-  "total_eventos": 121,
+  "total_eventos": 129,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 14,
+      "count": 16,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 8,
-      "drop_pct": 43
+      "count": 6,
+      "drop_pct": 63
     },
     {
       "label": "Inicio formulario",
-      "count": 5,
-      "drop_pct": 38
+      "count": 3,
+      "drop_pct": 50
     },
     {
       "label": "Preview live OK",
-      "count": 5,
+      "count": 3,
       "drop_pct": 0
     },
     {
       "label": "Pago iniciado",
-      "count": 1,
-      "drop_pct": 80
+      "count": 0,
+      "drop_pct": 100
     },
     {
       "label": "Venta confirmada",
       "count": 0,
-      "drop_pct": 100
+      "drop_pct": 0
     }
   ],
   "funnel_plan": [
@@ -779,33 +769,33 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 39,
+      "count": 47,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 8,
-      "drop_pct": 79
+      "count": 6,
+      "drop_pct": 87
     },
     {
       "label": "Ads inicio formulario",
-      "count": 7,
-      "drop_pct": 13
+      "count": 5,
+      "drop_pct": 17
     },
     {
       "label": "Ads preview OK",
-      "count": 5,
-      "drop_pct": 29
+      "count": 3,
+      "drop_pct": 40
     },
     {
       "label": "Ads inicio pago",
-      "count": 1,
-      "drop_pct": 80
+      "count": 0,
+      "drop_pct": 100
     },
     {
       "label": "Ads vuelta sin pago",
       "count": 0,
-      "drop_pct": 100
+      "drop_pct": 0
     },
     {
       "label": "Ads venta",
@@ -818,20 +808,21 @@
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
-    "form_first_input": 1,
+    "form_first_input": 0,
     "doc_selected": 4
   },
   "cuello_botella": {
     "funnel": "doc",
-    "etapa": "Venta confirmada",
+    "etapa": "Pago iniciado",
     "drop_pct": 100,
     "count": 0
   },
   "diagnostico": {
     "problemas": [
+      "Google Ads: 5 formulario(s) iniciados sin pago → revisar confianza, precio visible o fricción de formulario.",
       "Muchos clics sin ventas → problema probable en precio, checkout o confianza.",
       "Tasa de conv muy baja (0.0%) → revisar copy, precio o flujo de pago",
-      "Fuente \"google_ads\": 31 clics y 0 ventas → landing o segmentación"
+      "Fuente \"google_ads\": 26 clics y 0 ventas → landing o segmentación"
     ],
     "oportunidades": [],
     "estado": "PROBLEMA"
