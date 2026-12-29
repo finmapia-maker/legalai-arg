@@ -1,27 +1,27 @@
 {
-  "fecha": "2026-12-28T21:23:41.567Z",
+  "fecha": "2026-12-29T18:37:39.460Z",
   "periodo_48h": {
-    "visitas": 15,
-    "clics": 28,
-    "ventas": 0,
-    "tasa_conv": "0.0%",
-    "total_ars": 0,
-    "total_eventos": 128,
+    "visitas": 16,
+    "clics": 43,
+    "ventas": 2,
+    "tasa_conv": "4.7%",
+    "total_ars": 18300,
+    "total_eventos": 180,
     "por_fuente": {
       "google_ads": {
-        "visitas": 10,
-        "clics": 28,
+        "visitas": 12,
+        "clics": 41,
         "ventas": 0,
         "total_ars": 0
       },
       "directo": {
         "visitas": 0,
-        "clics": 0,
-        "ventas": 0,
-        "total_ars": 0
+        "clics": 2,
+        "ventas": 2,
+        "total_ars": 18300
       },
       "DIRECTO": {
-        "visitas": 5,
+        "visitas": 4,
         "clics": 0,
         "ventas": 0,
         "total_ars": 0
@@ -29,32 +29,44 @@
     },
     "top_documentos": [
       {
+        "documento": "Documento legal: Contrato de alquiler de vivienda",
+        "eventos": 4,
+        "ventas": 2,
+        "total_ars": 18300
+      },
+      {
         "documento": "index",
-        "eventos": 63,
+        "eventos": 72,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 42,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Notificación MercadoPago",
-        "eventos": 8,
+        "eventos": 50,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 7,
+        "eventos": 28,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Notificación MercadoPago",
+        "eventos": 16,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler temporario turístico",
-        "eventos": 6,
+        "eventos": 4,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Error al verificar pago MercadoPago",
+        "eventos": 2,
         "ventas": 0,
         "total_ars": 0
       },
@@ -63,32 +75,533 @@
         "eventos": 2,
         "ventas": 0,
         "total_ars": 0
+      },
+      {
+        "documento": "pagar_mp",
+        "eventos": 1,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler de local comercial",
+        "eventos": 1,
+        "ventas": 0,
+        "total_ars": 0
       }
     ],
-    "ultimas_conversiones": []
+    "ultimas_conversiones": [
+      {
+        "id": "SALE-196882339007",
+        "date": "2026-12-29T12:26:45.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de vivienda",
+        "category": "mercadopago",
+        "amount": 9100,
+        "currency": "ARS",
+        "amount_ars": 9100,
+        "payment_method": "MercadoPago",
+        "payment_id": "196882339007",
+        "order_id": "doc_sess_1798561559686",
+        "status": "approved",
+        "customer": "matiasbinda@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-196882339007",
+          "payment_id": "196882339007",
+          "order_id": "doc_sess_1798561559686",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de vivienda",
+          "category": "mercadopago",
+          "amount": 9100,
+          "amount_ars": 9100,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "matiasbinda@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-29T12:26:45.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "196882339007",
+            "externalRef": "doc_sess_1798561559686",
+            "payment_status": "approved",
+            "approved_at": "2026-12-29T12:26:45.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.122.89.77",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de vivienda",
+                    "unit_price": "9100"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 163.8,
+                    "refunded": 0
+                  },
+                  "base_amount": 9100,
+                  "client_id": 0,
+                  "date_created": "2026-12-29T12:26:44.000-04:00",
+                  "external_charge_id": "01MB1A099BWY3K2X3WMG08Z5CB",
+                  "id": "196882339007-001",
+                  "last_updated": "2026-12-29T12:26:44.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-29T12:26:44.923-04:00",
+                  "execution_id": "01MB1A098RWCMJMWJRQ947JTR2"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-29T12:26:45.000-04:00",
+              "date_created": "2026-12-29T12:26:44.000-04:00",
+              "date_last_updated": "2026-12-29T12:26:45.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de vivienda",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798561559686",
+              "fee_details": [
+                {
+                  "amount": 163.8,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 196882339007,
+              "idempotency_key": "idempotencyKeyPostPay_92c6541fe1e453a81420911f05f3f49c3e698099922dc9447c6631408201b28e_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "CjwKCAiA0c3ZBhAoEiwAYgvBU7KH1shXBtTutmnKbfJQBKC-TE24Yq-JLEc-gi8yZ3oqBduTLfPJlhoCsJ8QAvD_BwE",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798561559686",
+                "titulo": "Contrato de alquiler de vivienda",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1649.2",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-02T12:26:45.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47450643642",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "matiasbinda@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "3645171447",
+                "identification": {
+                  "number": "20355312608",
+                  "type": "CUIL"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB1A08Q5HN9WX0EG10ZQ9T2C",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9100,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 8936.2,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9100
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "SALE-196863267355",
+        "date": "2026-12-29T10:49:51.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de vivienda",
+        "category": "mercadopago",
+        "amount": 9200,
+        "currency": "ARS",
+        "amount_ars": 9200,
+        "payment_method": "MercadoPago",
+        "payment_id": "196863267355",
+        "order_id": "doc_sess_1798555774929",
+        "status": "approved",
+        "customer": "ferchuligomez@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-196863267355",
+          "payment_id": "196863267355",
+          "order_id": "doc_sess_1798555774929",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de vivienda",
+          "category": "mercadopago",
+          "amount": 9200,
+          "amount_ars": 9200,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "ferchuligomez@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-29T10:49:51.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "196863267355",
+            "externalRef": "doc_sess_1798555774929",
+            "payment_status": "approved",
+            "approved_at": "2026-12-29T10:49:51.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "190.183.80.173",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de vivienda",
+                    "unit_price": "9200"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 165.6,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-29T10:49:51.000-04:00",
+                  "external_charge_id": "01MB14EVPM68QBPW4ZNZJFN94Z",
+                  "id": "196863267355-001",
+                  "last_updated": "2026-12-29T10:49:51.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-29T10:49:51.072-04:00",
+                  "execution_id": "01MB14EVP41QKYQGZ5PE32TY4M"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-29T10:49:51.000-04:00",
+              "date_created": "2026-12-29T10:49:51.000-04:00",
+              "date_last_updated": "2026-12-29T10:49:51.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de vivienda",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798555774929",
+              "fee_details": [
+                {
+                  "amount": 165.6,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 196863267355,
+              "idempotency_key": "idempotencyKeyPostPay_94a9af3fb672fa8a40c338d444802b79f7388f0d514f8e6e4aa40cdb9340ce51_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "CjwKCAiA0c3ZBhAoEiwAYgvBUwM4i1AlI2up8gr14BpImvOTjJy0vtZXHNtMYyiefGtw94qWuOQQmBoC9K0QAvD_BwE",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798555774929",
+                "titulo": "Contrato de alquiler de vivienda",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1654.7",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-02T10:49:51.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47417228153",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "ferchuligomez@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "617662692",
+                "identification": {
+                  "number": "20431254752",
+                  "type": "CUIL"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB14EV50SZ64ASRVT86RW1BS",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9200,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 9034.4,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9200
+              }
+            }
+          }
+        }
+      }
+    ]
   },
   "periodo_7d": {
-    "visitas": 48,
-    "clics": 110,
-    "ventas": 0,
-    "tasa_conv": "0.0%",
-    "total_ars": 0,
-    "total_eventos": 462,
+    "visitas": 47,
+    "clics": 122,
+    "ventas": 2,
+    "tasa_conv": "1.6%",
+    "total_ars": 18300,
+    "total_eventos": 493,
     "por_fuente": {
       "google_ads": {
-        "visitas": 30,
-        "clics": 109,
+        "visitas": 31,
+        "clics": 119,
         "ventas": 0,
         "total_ars": 0
       },
       "directo": {
         "visitas": 0,
-        "clics": 0,
-        "ventas": 0,
-        "total_ars": 0
+        "clics": 2,
+        "ventas": 2,
+        "total_ars": 18300
       },
       "DIRECTO": {
-        "visitas": 18,
+        "visitas": 16,
         "clics": 1,
         "ventas": 0,
         "total_ars": 0
@@ -96,26 +609,32 @@
     },
     "top_documentos": [
       {
+        "documento": "Documento legal: Contrato de alquiler de vivienda",
+        "eventos": 4,
+        "ventas": 2,
+        "total_ars": 18300
+      },
+      {
         "documento": "index",
-        "eventos": 228,
+        "eventos": 236,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 166,
+        "eventos": 155,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 38,
+        "eventos": 57,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Notificación MercadoPago",
-        "eventos": 8,
+        "eventos": 16,
         "ventas": 0,
         "total_ars": 0
       },
@@ -127,13 +646,19 @@
       },
       {
         "documento": "planes",
-        "eventos": 8,
+        "eventos": 7,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de local comercial",
-        "eventos": 4,
+        "eventos": 5,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Error al verificar pago MercadoPago",
+        "eventos": 2,
         "ventas": 0,
         "total_ars": 0
       },
@@ -144,56 +669,559 @@
         "total_ars": 0
       }
     ],
-    "ultimas_conversiones": []
+    "ultimas_conversiones": [
+      {
+        "id": "SALE-196882339007",
+        "date": "2026-12-29T12:26:45.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de vivienda",
+        "category": "mercadopago",
+        "amount": 9100,
+        "currency": "ARS",
+        "amount_ars": 9100,
+        "payment_method": "MercadoPago",
+        "payment_id": "196882339007",
+        "order_id": "doc_sess_1798561559686",
+        "status": "approved",
+        "customer": "matiasbinda@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-196882339007",
+          "payment_id": "196882339007",
+          "order_id": "doc_sess_1798561559686",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de vivienda",
+          "category": "mercadopago",
+          "amount": 9100,
+          "amount_ars": 9100,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "matiasbinda@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-29T12:26:45.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "196882339007",
+            "externalRef": "doc_sess_1798561559686",
+            "payment_status": "approved",
+            "approved_at": "2026-12-29T12:26:45.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.122.89.77",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de vivienda",
+                    "unit_price": "9100"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 163.8,
+                    "refunded": 0
+                  },
+                  "base_amount": 9100,
+                  "client_id": 0,
+                  "date_created": "2026-12-29T12:26:44.000-04:00",
+                  "external_charge_id": "01MB1A099BWY3K2X3WMG08Z5CB",
+                  "id": "196882339007-001",
+                  "last_updated": "2026-12-29T12:26:44.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-29T12:26:44.923-04:00",
+                  "execution_id": "01MB1A098RWCMJMWJRQ947JTR2"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-29T12:26:45.000-04:00",
+              "date_created": "2026-12-29T12:26:44.000-04:00",
+              "date_last_updated": "2026-12-29T12:26:45.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de vivienda",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798561559686",
+              "fee_details": [
+                {
+                  "amount": 163.8,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 196882339007,
+              "idempotency_key": "idempotencyKeyPostPay_92c6541fe1e453a81420911f05f3f49c3e698099922dc9447c6631408201b28e_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "CjwKCAiA0c3ZBhAoEiwAYgvBU7KH1shXBtTutmnKbfJQBKC-TE24Yq-JLEc-gi8yZ3oqBduTLfPJlhoCsJ8QAvD_BwE",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798561559686",
+                "titulo": "Contrato de alquiler de vivienda",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1649.2",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-02T12:26:45.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47450643642",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "matiasbinda@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "3645171447",
+                "identification": {
+                  "number": "20355312608",
+                  "type": "CUIL"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB1A08Q5HN9WX0EG10ZQ9T2C",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9100,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 8936.2,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9100
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "SALE-196863267355",
+        "date": "2026-12-29T10:49:51.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de vivienda",
+        "category": "mercadopago",
+        "amount": 9200,
+        "currency": "ARS",
+        "amount_ars": 9200,
+        "payment_method": "MercadoPago",
+        "payment_id": "196863267355",
+        "order_id": "doc_sess_1798555774929",
+        "status": "approved",
+        "customer": "ferchuligomez@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-196863267355",
+          "payment_id": "196863267355",
+          "order_id": "doc_sess_1798555774929",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de vivienda",
+          "category": "mercadopago",
+          "amount": 9200,
+          "amount_ars": 9200,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "ferchuligomez@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-29T10:49:51.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "196863267355",
+            "externalRef": "doc_sess_1798555774929",
+            "payment_status": "approved",
+            "approved_at": "2026-12-29T10:49:51.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "190.183.80.173",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de vivienda",
+                    "unit_price": "9200"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 165.6,
+                    "refunded": 0
+                  },
+                  "base_amount": 9200,
+                  "client_id": 0,
+                  "date_created": "2026-12-29T10:49:51.000-04:00",
+                  "external_charge_id": "01MB14EVPM68QBPW4ZNZJFN94Z",
+                  "id": "196863267355-001",
+                  "last_updated": "2026-12-29T10:49:51.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-29T10:49:51.072-04:00",
+                  "execution_id": "01MB14EVP41QKYQGZ5PE32TY4M"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-29T10:49:51.000-04:00",
+              "date_created": "2026-12-29T10:49:51.000-04:00",
+              "date_last_updated": "2026-12-29T10:49:51.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de vivienda",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798555774929",
+              "fee_details": [
+                {
+                  "amount": 165.6,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 196863267355,
+              "idempotency_key": "idempotencyKeyPostPay_94a9af3fb672fa8a40c338d444802b79f7388f0d514f8e6e4aa40cdb9340ce51_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "CjwKCAiA0c3ZBhAoEiwAYgvBUwM4i1AlI2up8gr14BpImvOTjJy0vtZXHNtMYyiefGtw94qWuOQQmBoC9K0QAvD_BwE",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798555774929",
+                "titulo": "Contrato de alquiler de vivienda",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1654.7",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-02T10:49:51.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47417228153",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "ferchuligomez@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "617662692",
+                "identification": {
+                  "number": "20431254752",
+                  "type": "CUIL"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB14EV50SZ64ASRVT86RW1BS",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 9200,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 9034.4,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 9200
+              }
+            }
+          }
+        }
+      }
+    ]
   },
   "embudo_eventos": {
-    "ads_landing_view": 40,
-    "scroll_75pct": 13,
-    "doc_selected": 1,
-    "cta_generador": 13,
-    "inicio_formulario": 2,
-    "scroll_50pct": 7,
-    "page_view": 15,
-    "scroll_25pct": 14,
-    "cta_doc_inline": 4,
-    "payment_webhook_received": 8,
-    "frontend_error": 3,
+    "scroll_75pct": 14,
+    "cta_generador": 18,
+    "ads_landing_view": 47,
+    "payment_status_updated": 1,
+    "payment_webhook_received": 16,
+    "scroll_25pct": 12,
+    "page_view": 16,
+    "scroll_50pct": 8,
+    "document_generation_failed": 1,
+    "document_generated": 1,
+    "error": 2,
+    "server_document_generation_failed": 2,
+    "backup_email_error": 2,
+    "server_document_generated": 2,
+    "stored_pdf_saved": 2,
+    "server_document_generation_started": 2,
+    "payment_approved": 2,
+    "mp_preference_ok": 2,
+    "checkout_start": 1,
+    "click_pagar": 4,
+    "form_first_input": 4,
     "preview_live_ok": 3,
-    "click_pagar": 2,
-    "form_first_input": 1,
+    "interaccion": 1,
+    "cta_doc_inline": 6,
+    "click_comercial": 1,
+    "frontend_error": 5,
+    "doc_selected": 1,
+    "inicio_formulario": 2,
     "click_residencial": 2
   },
-  "total_eventos": 128,
+  "total_eventos": 180,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 15,
+      "count": 16,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 7,
-      "drop_pct": 53
+      "count": 10,
+      "drop_pct": 38
     },
     {
       "label": "Inicio formulario",
-      "count": 3,
-      "drop_pct": 57
+      "count": 6,
+      "drop_pct": 40
     },
     {
       "label": "Preview live OK",
       "count": 3,
-      "drop_pct": 0
+      "drop_pct": 50
     },
     {
       "label": "Pago iniciado",
-      "count": 2,
-      "drop_pct": 33
+      "count": 5,
+      "drop_pct": 0
     },
     {
       "label": "Venta confirmada",
-      "count": 0,
-      "drop_pct": 100
+      "count": 2,
+      "drop_pct": 60
     }
   ],
   "funnel_plan": [
@@ -221,28 +1249,28 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 50,
+      "count": 59,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 7,
-      "drop_pct": 86
+      "count": 10,
+      "drop_pct": 83
     },
     {
       "label": "Ads inicio formulario",
-      "count": 7,
+      "count": 12,
       "drop_pct": 0
     },
     {
       "label": "Ads preview OK",
       "count": 3,
-      "drop_pct": 57
+      "drop_pct": 75
     },
     {
       "label": "Ads inicio pago",
-      "count": 2,
-      "drop_pct": 33
+      "count": 4,
+      "drop_pct": 0
     },
     {
       "label": "Ads vuelta sin pago",
@@ -256,27 +1284,28 @@
     }
   ],
   "alertas_tracking": {
-    "frontend_errors": 3,
+    "frontend_errors": 5,
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
-    "form_first_input": 1,
+    "form_first_input": 4,
     "doc_selected": 1
   },
   "cuello_botella": {
-    "funnel": "doc",
-    "etapa": "Venta confirmada",
+    "funnel": "planes",
+    "etapa": "Pago plan iniciado",
     "drop_pct": 100,
     "count": 0
   },
   "diagnostico": {
     "problemas": [
-      "Errores frontend detectados: 3 → revisar consola/compatibilidad mobile.",
-      "Muchos clics sin ventas → problema probable en precio, checkout o confianza.",
-      "Tasa de conv muy baja (0.0%) → revisar copy, precio o flujo de pago",
-      "Fuente \"google_ads\": 28 clics y 0 ventas → landing o segmentación"
+      "Errores frontend detectados: 5 → revisar consola/compatibilidad mobile.",
+      "Fuente \"google_ads\": 41 clics y 0 ventas → landing o segmentación"
     ],
-    "oportunidades": [],
+    "oportunidades": [
+      "2 venta(s) confirmada(s) en 48h → analizar fuente/documento y escalar lo que convirtió.",
+      "Fuente más rentable: \"directo\" (2 ventas)"
+    ],
     "estado": "PROBLEMA"
   }
 }
