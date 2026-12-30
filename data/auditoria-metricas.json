@@ -1,28 +1,28 @@
 {
-  "fecha": "2026-12-29T18:37:39.460Z",
+  "fecha": "2026-12-30T23:11:32.640Z",
   "periodo_48h": {
-    "visitas": 16,
-    "clics": 43,
-    "ventas": 2,
-    "tasa_conv": "4.7%",
-    "total_ars": 18300,
-    "total_eventos": 180,
+    "visitas": 27,
+    "clics": 96,
+    "ventas": 4,
+    "tasa_conv": "4.2%",
+    "total_ars": 40000,
+    "total_eventos": 304,
     "por_fuente": {
       "google_ads": {
-        "visitas": 12,
-        "clics": 41,
+        "visitas": 16,
+        "clics": 77,
         "ventas": 0,
         "total_ars": 0
       },
       "directo": {
         "visitas": 0,
-        "clics": 2,
-        "ventas": 2,
-        "total_ars": 18300
+        "clics": 4,
+        "ventas": 4,
+        "total_ars": 40000
       },
       "DIRECTO": {
-        "visitas": 4,
-        "clics": 0,
+        "visitas": 11,
+        "clics": 15,
         "ventas": 0,
         "total_ars": 0
       }
@@ -35,61 +35,549 @@
         "total_ars": 18300
       },
       {
+        "documento": "Documento legal: Contrato de alquiler de local comercial",
+        "eventos": 3,
+        "ventas": 2,
+        "total_ars": 21700
+      },
+      {
         "documento": "index",
-        "eventos": 72,
+        "eventos": 119,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 50,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler de vivienda",
-        "eventos": 28,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Notificación MercadoPago",
-        "eventos": 16,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler temporario turístico",
-        "eventos": 4,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Error al verificar pago MercadoPago",
-        "eventos": 2,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "planes",
-        "eventos": 2,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "pagar_mp",
-        "eventos": 1,
+        "eventos": 66,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de local comercial",
-        "eventos": 1,
+        "eventos": 47,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler de vivienda",
+        "eventos": 34,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Notificación MercadoPago",
+        "eventos": 15,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "planes",
+        "eventos": 5,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler temporario turístico",
+        "eventos": 5,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Error al verificar pago MercadoPago",
+        "eventos": 4,
         "ventas": 0,
         "total_ars": 0
       }
     ],
     "ultimas_conversiones": [
+      {
+        "id": "SALE-198293327156",
+        "date": "2026-12-30T18:16:53.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de local comercial",
+        "category": "mercadopago",
+        "amount": 10900,
+        "currency": "ARS",
+        "amount_ars": 10900,
+        "payment_method": "MercadoPago",
+        "payment_id": "198293327156",
+        "order_id": "doc_sess_1798668996425",
+        "status": "approved",
+        "customer": "giulianaviolino017@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-198293327156",
+          "payment_id": "198293327156",
+          "order_id": "doc_sess_1798668996425",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de local comercial",
+          "category": "mercadopago",
+          "amount": 10900,
+          "amount_ars": 10900,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "giulianaviolino017@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-30T18:16:53.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "198293327156",
+            "externalRef": "doc_sess_1798668996425",
+            "payment_status": "approved",
+            "approved_at": "2026-12-30T18:16:53.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.111.118.87",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de local comercial",
+                    "unit_price": "10900"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 196.2,
+                    "refunded": 0
+                  },
+                  "base_amount": 10900,
+                  "client_id": 0,
+                  "date_created": "2026-12-30T18:16:52.000-04:00",
+                  "external_charge_id": "01MB4GE3YQRHKVYF62XC8VBD64",
+                  "id": "198293327156-001",
+                  "last_updated": "2026-12-30T18:16:52.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-30T18:16:52.961-04:00",
+                  "execution_id": "01MB4GE3Y4H8BP63T9YSVV90ZV"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-30T18:16:53.000-04:00",
+              "date_created": "2026-12-30T18:16:52.000-04:00",
+              "date_last_updated": "2026-12-30T18:16:53.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de local comercial",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798668996425",
+              "fee_details": [
+                {
+                  "amount": 196.2,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 198293327156,
+              "idempotency_key": "idempotencyKeyPostPay_570cefbc1c39f764adb8f38edc4768886630cef6b5c8f9bd948c845fd13eecbf_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798668996425",
+                "titulo": "Contrato de alquiler de local comercial",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1667.5",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-03T18:16:53.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47460341421",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "giulianaviolino017@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "1415137492",
+                "identification": {
+                  "number": "27468485880",
+                  "type": "CUIL"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB4GE3D8KCYFA7K071HG20QH",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 10900,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 10703.8,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 10900
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "SALE-198219231508",
+        "date": "2026-12-30T12:14:31.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de local comercial",
+        "category": "mercadopago",
+        "amount": 10800,
+        "currency": "ARS",
+        "amount_ars": 10800,
+        "payment_method": "MercadoPago",
+        "payment_id": "198219231508",
+        "order_id": "doc_sess_1798647248512",
+        "status": "approved",
+        "customer": "violinoaxel61@hotmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-198219231508",
+          "payment_id": "198219231508",
+          "order_id": "doc_sess_1798647248512",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de local comercial",
+          "category": "mercadopago",
+          "amount": 10800,
+          "amount_ars": 10800,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "violinoaxel61@hotmail.com",
+          "affiliate": "",
+          "date": "2026-12-30T12:14:31.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "198219231508",
+            "externalRef": "doc_sess_1798647248512",
+            "payment_status": "approved",
+            "approved_at": "2026-12-30T12:14:31.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.111.118.87",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de local comercial",
+                    "unit_price": "10800"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 194.4,
+                    "refunded": 0
+                  },
+                  "base_amount": 10800,
+                  "client_id": 0,
+                  "date_created": "2026-12-30T12:14:30.000-04:00",
+                  "external_charge_id": "01MB3VPK9FDN9NRXD3CTYS0TG1",
+                  "id": "198219231508-001",
+                  "last_updated": "2026-12-30T12:14:30.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-30T12:14:30.714-04:00",
+                  "execution_id": "01MB3VPK8WB5WKATA1TAABKAWW"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-30T12:14:31.000-04:00",
+              "date_created": "2026-12-30T12:14:30.000-04:00",
+              "date_last_updated": "2026-12-30T12:14:32.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de local comercial",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798647248512",
+              "fee_details": [
+                {
+                  "amount": 194.4,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 198219231508,
+              "idempotency_key": "idempotencyKeyPostPay_8279cd5ea72d2e23b320a91899a914f05ce7689d14310d80f61dd8622d52e475_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "EAIaIQobChMIgtT8lrz7mAMV8VZIAB1CliTwEAMYASABEgLCSvD_BwE",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798647248512",
+                "titulo": "Contrato de alquiler de local comercial",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Desktop",
+                "dolar_rate": "1652.3",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-03T12:14:31.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47448494937",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "violinoaxel61@hotmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "3245621927",
+                "identification": {
+                  "number": "20203245611",
+                  "type": "CUIT"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Payer",
+                  "state_id": "AR-X"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB3VPJRFB61ZJR2V6WP4S2WV",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 10800,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 10605.6,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 10800
+              }
+            }
+          }
+        }
+      },
       {
         "id": "SALE-196882339007",
         "date": "2026-12-29T12:26:45.000-04:00",
@@ -581,28 +1069,28 @@
     ]
   },
   "periodo_7d": {
-    "visitas": 47,
-    "clics": 122,
-    "ventas": 2,
-    "tasa_conv": "1.6%",
-    "total_ars": 18300,
-    "total_eventos": 493,
+    "visitas": 59,
+    "clics": 168,
+    "ventas": 4,
+    "tasa_conv": "2.4%",
+    "total_ars": 40000,
+    "total_eventos": 603,
     "por_fuente": {
       "google_ads": {
-        "visitas": 31,
-        "clics": 119,
+        "visitas": 37,
+        "clics": 148,
         "ventas": 0,
         "total_ars": 0
       },
       "directo": {
         "visitas": 0,
-        "clics": 2,
-        "ventas": 2,
-        "total_ars": 18300
+        "clics": 4,
+        "ventas": 4,
+        "total_ars": 40000
       },
       "DIRECTO": {
-        "visitas": 16,
-        "clics": 1,
+        "visitas": 22,
+        "clics": 16,
         "ventas": 0,
         "total_ars": 0
       }
@@ -615,61 +1103,549 @@
         "total_ars": 18300
       },
       {
+        "documento": "Documento legal: Contrato de alquiler de local comercial",
+        "eventos": 3,
+        "ventas": 2,
+        "total_ars": 21700
+      },
+      {
         "documento": "index",
-        "eventos": 236,
+        "eventos": 272,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "contrato-alquiler",
-        "eventos": 155,
+        "eventos": 163,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de vivienda",
-        "eventos": 57,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Notificación MercadoPago",
-        "eventos": 16,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de alquiler temporario turístico",
-        "eventos": 8,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "planes",
-        "eventos": 7,
+        "eventos": 58,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Contrato de alquiler de local comercial",
-        "eventos": 5,
+        "eventos": 50,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Notificación MercadoPago",
+        "eventos": 23,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "Contrato de alquiler temporario turístico",
+        "eventos": 13,
+        "ventas": 0,
+        "total_ars": 0
+      },
+      {
+        "documento": "planes",
+        "eventos": 9,
         "ventas": 0,
         "total_ars": 0
       },
       {
         "documento": "Error al verificar pago MercadoPago",
-        "eventos": 2,
-        "ventas": 0,
-        "total_ars": 0
-      },
-      {
-        "documento": "Contrato de compraventa de inmueble",
-        "eventos": 2,
+        "eventos": 4,
         "ventas": 0,
         "total_ars": 0
       }
     ],
     "ultimas_conversiones": [
+      {
+        "id": "SALE-198293327156",
+        "date": "2026-12-30T18:16:53.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de local comercial",
+        "category": "mercadopago",
+        "amount": 10900,
+        "currency": "ARS",
+        "amount_ars": 10900,
+        "payment_method": "MercadoPago",
+        "payment_id": "198293327156",
+        "order_id": "doc_sess_1798668996425",
+        "status": "approved",
+        "customer": "giulianaviolino017@gmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-198293327156",
+          "payment_id": "198293327156",
+          "order_id": "doc_sess_1798668996425",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de local comercial",
+          "category": "mercadopago",
+          "amount": 10900,
+          "amount_ars": 10900,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "giulianaviolino017@gmail.com",
+          "affiliate": "",
+          "date": "2026-12-30T18:16:53.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "198293327156",
+            "externalRef": "doc_sess_1798668996425",
+            "payment_status": "approved",
+            "approved_at": "2026-12-30T18:16:53.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.111.118.87",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de local comercial",
+                    "unit_price": "10900"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 196.2,
+                    "refunded": 0
+                  },
+                  "base_amount": 10900,
+                  "client_id": 0,
+                  "date_created": "2026-12-30T18:16:52.000-04:00",
+                  "external_charge_id": "01MB4GE3YQRHKVYF62XC8VBD64",
+                  "id": "198293327156-001",
+                  "last_updated": "2026-12-30T18:16:52.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-30T18:16:52.961-04:00",
+                  "execution_id": "01MB4GE3Y4H8BP63T9YSVV90ZV"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-30T18:16:53.000-04:00",
+              "date_created": "2026-12-30T18:16:52.000-04:00",
+              "date_last_updated": "2026-12-30T18:16:53.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de local comercial",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798668996425",
+              "fee_details": [
+                {
+                  "amount": 196.2,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 198293327156,
+              "idempotency_key": "idempotencyKeyPostPay_570cefbc1c39f764adb8f38edc4768886630cef6b5c8f9bd948c845fd13eecbf_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798668996425",
+                "titulo": "Contrato de alquiler de local comercial",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Mobile",
+                "dolar_rate": "1667.5",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-03T18:16:53.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47460341421",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "giulianaviolino017@gmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "1415137492",
+                "identification": {
+                  "number": "27468485880",
+                  "type": "CUIL"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Collector",
+                  "state_id": "NN"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB4GE3D8KCYFA7K071HG20QH",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 10900,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 10703.8,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 10900
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "SALE-198219231508",
+        "date": "2026-12-30T12:14:31.000-04:00",
+        "type": "payment_approved",
+        "product": "Documento legal: Contrato de alquiler de local comercial",
+        "category": "mercadopago",
+        "amount": 10800,
+        "currency": "ARS",
+        "amount_ars": 10800,
+        "payment_method": "MercadoPago",
+        "payment_id": "198219231508",
+        "order_id": "doc_sess_1798647248512",
+        "status": "approved",
+        "customer": "violinoaxel61@hotmail.com",
+        "affiliate": "",
+        "affiliate_source": "",
+        "commission_amount": 0,
+        "commission_currency": "",
+        "commission_status": "",
+        "plan_name": "",
+        "active_code": false,
+        "error_flag": false,
+        "error_tipo": "",
+        "error_detalle": "",
+        "raw": {
+          "id": "SALE-198219231508",
+          "payment_id": "198219231508",
+          "order_id": "doc_sess_1798647248512",
+          "type": "payment_approved",
+          "product": "Documento legal: Contrato de alquiler de local comercial",
+          "category": "mercadopago",
+          "amount": 10800,
+          "amount_ars": 10800,
+          "currency": "ARS",
+          "payment_method": "MercadoPago",
+          "status": "approved",
+          "customer": "violinoaxel61@hotmail.com",
+          "affiliate": "",
+          "date": "2026-12-30T12:14:31.000-04:00",
+          "raw": {
+            "source": "webhook",
+            "paymentId": "198219231508",
+            "externalRef": "doc_sess_1798647248512",
+            "payment_status": "approved",
+            "approved_at": "2026-12-30T12:14:31.000-04:00",
+            "preference_id": "",
+            "mp": {
+              "accounts_info": null,
+              "acquirer_reconciliation": [],
+              "additional_info": {
+                "ip_address": "186.111.118.87",
+                "items": [
+                  {
+                    "category_id": "others",
+                    "description": "-",
+                    "quantity": "1",
+                    "title": "Documento legal: Contrato de alquiler de local comercial",
+                    "unit_price": "10800"
+                  }
+                ],
+                "tracking_id": "platform:v1-blacklabel,so:ALL,type:N/A,security:none"
+              },
+              "authorization_code": null,
+              "binary_mode": false,
+              "brand_id": null,
+              "build_version": "3.195.0-rc-5",
+              "call_for_authorize_id": null,
+              "captured": true,
+              "card": {},
+              "charges_details": [
+                {
+                  "accounts": {
+                    "from": "collector",
+                    "to": "mp"
+                  },
+                  "amounts": {
+                    "original": 194.4,
+                    "refunded": 0
+                  },
+                  "base_amount": 10800,
+                  "client_id": 0,
+                  "date_created": "2026-12-30T12:14:30.000-04:00",
+                  "external_charge_id": "01MB3VPK9FDN9NRXD3CTYS0TG1",
+                  "id": "198219231508-001",
+                  "last_updated": "2026-12-30T12:14:30.000-04:00",
+                  "metadata": {
+                    "reason": "",
+                    "source": "proc-svc-charges",
+                    "source_detail": "processing_fee_charge"
+                  },
+                  "name": "mercadopago_fee",
+                  "rate": 1.8,
+                  "refund_charges": [],
+                  "reserve_id": null,
+                  "type": "fee",
+                  "update_charges": []
+                }
+              ],
+              "charges_execution_info": {
+                "internal_execution": {
+                  "date": "2026-12-30T12:14:30.714-04:00",
+                  "execution_id": "01MB3VPK8WB5WKATA1TAABKAWW"
+                }
+              },
+              "collector_id": 616777369,
+              "corporation_id": null,
+              "counter_currency": null,
+              "coupon_amount": 0,
+              "currency_id": "ARS",
+              "date_approved": "2026-12-30T12:14:31.000-04:00",
+              "date_created": "2026-12-30T12:14:30.000-04:00",
+              "date_last_updated": "2026-12-30T12:14:32.000-04:00",
+              "date_of_expiration": null,
+              "deduction_schema": null,
+              "description": "Documento legal: Contrato de alquiler de local comercial",
+              "differential_pricing_id": null,
+              "external_reference": "doc_sess_1798647248512",
+              "fee_details": [
+                {
+                  "amount": 194.4,
+                  "fee_payer": "collector",
+                  "type": "mercadopago_fee"
+                }
+              ],
+              "financing_group": null,
+              "id": 198219231508,
+              "idempotency_key": "idempotencyKeyPostPay_8279cd5ea72d2e23b320a91899a914f05ce7689d14310d80f61dd8622d52e475_536647448220284",
+              "installments": 1,
+              "integrator_id": null,
+              "issuer_id": "2005",
+              "live_mode": true,
+              "marketplace_owner": null,
+              "merchant_account_id": null,
+              "merchant_number": null,
+              "metadata": {
+                "gclid": "EAIaIQobChMIgtT8lrz7mAMV8VZIAB1CliTwEAMYASABEgLCSvD_BwE",
+                "legalai_tipo": "doc",
+                "utm_cmp": "",
+                "utm_med": "",
+                "legalai_external_ref": "doc_sess_1798647248512",
+                "titulo": "Contrato de alquiler de local comercial",
+                "origen": "index",
+                "utm_src": "",
+                "device": "Desktop",
+                "dolar_rate": "1652.3",
+                "legalai_ref": "",
+                "utm_cnt": ""
+              },
+              "money_release_date": "2027-02-03T12:14:31.000-04:00",
+              "money_release_schema": null,
+              "money_release_status": "pending",
+              "notification_url": null,
+              "operation_type": "regular_payment",
+              "order": {
+                "id": "47448494937",
+                "type": "mercadopago"
+              },
+              "payer": {
+                "email": "violinoaxel61@hotmail.com",
+                "entity_type": null,
+                "first_name": null,
+                "id": "3245621927",
+                "identification": {
+                  "number": "20203245611",
+                  "type": "CUIT"
+                },
+                "last_name": null,
+                "operator_id": null,
+                "phone": {
+                  "number": null,
+                  "extension": null,
+                  "area_code": null
+                },
+                "type": null
+              },
+              "payment_method": {
+                "id": "account_money",
+                "issuer_id": "2005",
+                "type": "account_money"
+              },
+              "payment_method_id": "account_money",
+              "payment_type_id": "account_money",
+              "platform_id": null,
+              "point_of_interaction": {
+                "application_data": {
+                  "name": "checkout-off",
+                  "operating_system": null,
+                  "version": "v2"
+                },
+                "business_info": {
+                  "branch": "Merchant Services",
+                  "sub_unit": "checkout_pro",
+                  "unit": "online_payments"
+                },
+                "location": {
+                  "source": "Payer",
+                  "state_id": "AR-X"
+                },
+                "references": [
+                  {
+                    "id": "ORD01MB3VPJRFB61ZJR2V6WP4S2WV",
+                    "type": "ORDER_MP"
+                  }
+                ],
+                "transaction_data": {
+                  "e2e_id": null
+                },
+                "type": "CHECKOUT"
+              },
+              "pos_id": null,
+              "processing_mode": "aggregator",
+              "refunds": [],
+              "release_info": {
+                "advance_provider": null,
+                "advance_provider_user": null,
+                "events": null,
+                "new_payments_release_model": true
+              },
+              "shipping_amount": 0,
+              "sponsor_id": null,
+              "statement_descriptor": null,
+              "status": "approved",
+              "status_detail": "accredited",
+              "store_id": null,
+              "tags": null,
+              "taxes_amount": 0,
+              "tenant_context": "mp",
+              "transaction_amount": 10800,
+              "transaction_amount_refunded": 0,
+              "transaction_details": {
+                "acquirer_reference": null,
+                "external_resource_url": null,
+                "financial_institution": null,
+                "installment_amount": 0,
+                "net_received_amount": 10605.6,
+                "overpaid_amount": 0,
+                "payable_deferral_period": null,
+                "payment_method_reference_id": null,
+                "total_paid_amount": 10800
+              }
+            }
+          }
+        }
+      },
       {
         "id": "SALE-196882339007",
         "date": "2026-12-29T12:26:45.000-04:00",
@@ -1161,78 +2137,80 @@
     ]
   },
   "embudo_eventos": {
-    "scroll_75pct": 14,
-    "cta_generador": 18,
-    "ads_landing_view": 47,
+    "ads_landing_view": 63,
+    "preview_live_ok": 13,
+    "scroll_75pct": 23,
+    "cta_generador": 30,
+    "click_residencial": 2,
+    "payment_webhook_received": 15,
+    "backup_email_error": 4,
+    "server_document_generation_failed": 4,
+    "server_document_generated": 4,
+    "stored_pdf_saved": 4,
+    "server_document_generation_started": 4,
+    "payment_approved": 4,
+    "error": 4,
+    "mp_preference_ok": 4,
+    "checkout_start": 2,
+    "click_pagar": 16,
+    "scroll_50pct": 21,
+    "form_first_input": 13,
+    "cta_doc_inline": 9,
+    "page_view": 27,
+    "interaccion": 2,
+    "document_generation_failed": 2,
+    "document_generation_started": 1,
+    "payment_returned": 1,
+    "scroll_25pct": 19,
+    "inicio_formulario": 5,
+    "doc_selected": 3,
     "payment_status_updated": 1,
-    "payment_webhook_received": 16,
-    "scroll_25pct": 12,
-    "page_view": 16,
-    "scroll_50pct": 8,
-    "document_generation_failed": 1,
     "document_generated": 1,
-    "error": 2,
-    "server_document_generation_failed": 2,
-    "backup_email_error": 2,
-    "server_document_generated": 2,
-    "stored_pdf_saved": 2,
-    "server_document_generation_started": 2,
-    "payment_approved": 2,
-    "mp_preference_ok": 2,
-    "checkout_start": 1,
-    "click_pagar": 4,
-    "form_first_input": 4,
-    "preview_live_ok": 3,
-    "interaccion": 1,
-    "cta_doc_inline": 6,
     "click_comercial": 1,
-    "frontend_error": 5,
-    "doc_selected": 1,
-    "inicio_formulario": 2,
-    "click_residencial": 2
+    "frontend_error": 2
   },
-  "total_eventos": 180,
+  "total_eventos": 304,
   "funnel_doc": [
     {
       "label": "Visitas",
-      "count": 16,
+      "count": 27,
       "drop_pct": 0
     },
     {
       "label": "Documento elegido",
-      "count": 10,
-      "drop_pct": 38
+      "count": 15,
+      "drop_pct": 44
     },
     {
       "label": "Inicio formulario",
-      "count": 6,
-      "drop_pct": 40
+      "count": 18,
+      "drop_pct": 0
     },
     {
       "label": "Preview live OK",
-      "count": 3,
-      "drop_pct": 50
+      "count": 13,
+      "drop_pct": 28
     },
     {
       "label": "Pago iniciado",
-      "count": 5,
+      "count": 18,
       "drop_pct": 0
     },
     {
       "label": "Venta confirmada",
-      "count": 2,
-      "drop_pct": 60
+      "count": 4,
+      "drop_pct": 78
     }
   ],
   "funnel_plan": [
     {
       "label": "Visitas planes",
-      "count": 2,
+      "count": 5,
       "drop_pct": 0
     },
     {
       "label": "Click plan",
-      "count": 2,
+      "count": 5,
       "drop_pct": 0
     },
     {
@@ -1249,28 +2227,28 @@
   "funnel_ads": [
     {
       "label": "Ads visitas",
-      "count": 59,
+      "count": 76,
       "drop_pct": 0
     },
     {
       "label": "Ads click documento",
-      "count": 10,
+      "count": 13,
       "drop_pct": 83
     },
     {
       "label": "Ads inicio formulario",
-      "count": 12,
+      "count": 22,
       "drop_pct": 0
     },
     {
       "label": "Ads preview OK",
-      "count": 3,
-      "drop_pct": 75
+      "count": 12,
+      "drop_pct": 45
     },
     {
       "label": "Ads inicio pago",
-      "count": 4,
-      "drop_pct": 0
+      "count": 9,
+      "drop_pct": 25
     },
     {
       "label": "Ads vuelta sin pago",
@@ -1284,12 +2262,12 @@
     }
   ],
   "alertas_tracking": {
-    "frontend_errors": 5,
+    "frontend_errors": 2,
     "preview_live_errors": 0,
     "payment_return_failed": 0,
     "obsolete_url_views": 0,
-    "form_first_input": 4,
-    "doc_selected": 1
+    "form_first_input": 13,
+    "doc_selected": 3
   },
   "cuello_botella": {
     "funnel": "planes",
@@ -1299,12 +2277,13 @@
   },
   "diagnostico": {
     "problemas": [
-      "Errores frontend detectados: 5 → revisar consola/compatibilidad mobile.",
-      "Fuente \"google_ads\": 41 clics y 0 ventas → landing o segmentación"
+      "Errores frontend detectados: 2 → revisar consola/compatibilidad mobile.",
+      "Fuente \"google_ads\": 77 clics y 0 ventas → landing o segmentación",
+      "Fuente \"DIRECTO\": 15 clics y 0 ventas → landing o segmentación"
     ],
     "oportunidades": [
-      "2 venta(s) confirmada(s) en 48h → analizar fuente/documento y escalar lo que convirtió.",
-      "Fuente más rentable: \"directo\" (2 ventas)"
+      "4 venta(s) confirmada(s) en 48h → analizar fuente/documento y escalar lo que convirtió.",
+      "Fuente más rentable: \"directo\" (4 ventas)"
     ],
     "estado": "PROBLEMA"
   }
