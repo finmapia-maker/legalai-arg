@@ -456,10 +456,10 @@
       "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "PROPONER_CAMBIO",
-  "fecha": "2026-12-30T23:11:32.639Z",
-  "ultima_prioridad": "alta",
-  "ultimo_embudo": "Ads venta / Pago plan iniciado",
+  "ultima_decision": "NO_CAMBIAR",
+  "fecha": "2026-12-31T18:29:45.157Z",
+  "ultima_prioridad": "baja",
+  "ultimo_embudo": null,
   "cambio_activo": {
     "descripcion": "1) Investigar y corregir los 2 errores frontend activos que probablemente bloquean el flujo de pago en tráfico Ads (distinto contexto/device que directo). 2) Auditar el flujo de pago de planes: 5 clicks en plan y 0 pagos iniciados indica que el botón de pago de planes está roto o redirige a error. 3) Separar métricas de conversión por fuente en el checkout para confirmar si el redirect de MercadoPago falla específicamente para Ads (UTM presente) vs directo.",
     "archivo": "checkout.html",
