@@ -454,19 +454,24 @@
       "descripcion": "1) Investigar y corregir los 2 errores frontend activos que probablemente bloquean el flujo de pago en tráfico Ads (distinto contexto/device que directo). 2) Auditar el flujo de pago de planes: 5 clicks en plan y 0 pagos iniciados indica que el botón de pago de planes está roto o redirige a error. 3) Separar métricas de conversión por fuente en el checkout para confirmar si el redirect de MercadoPago falla específicamente para Ads (UTM presente) vs directo.",
       "fecha": "2026-12-30T23:11:32.639Z",
       "resultado_pendiente": true
+    },
+    {
+      "descripcion": "Reemplazar redirect dinámico de MercadoPago por preferencia pre-generada server-side al momento de cargar el preview, de modo que el botón de pago use un link estático ya válido. Eliminar cualquier lógica JS que dependa de UTM o parámetros de Ads en la construcción del link de pago, ya que puede estar generando URLs malformadas solo para tráfico pago. Agregar fallback visible si el redirect falla (mensaje de error + botón alternativo con WhatsApp/email).",
+      "fecha": "2027-01-02T17:16:29.621Z",
+      "resultado_pendiente": true
     }
   ],
-  "ultima_decision": "NO_CAMBIAR",
-  "fecha": "2027-01-01T18:45:32.406Z",
-  "ultima_prioridad": "baja",
-  "ultimo_embudo": null,
+  "ultima_decision": "PROPONER_CAMBIO",
+  "fecha": "2027-01-02T17:16:29.621Z",
+  "ultima_prioridad": "alta",
+  "ultimo_embudo": "Ads inicio pago → venta confirmada",
   "cambio_activo": {
-    "descripcion": "1) Investigar y corregir los 2 errores frontend activos que probablemente bloquean el flujo de pago en tráfico Ads (distinto contexto/device que directo). 2) Auditar el flujo de pago de planes: 5 clicks en plan y 0 pagos iniciados indica que el botón de pago de planes está roto o redirige a error. 3) Separar métricas de conversión por fuente en el checkout para confirmar si el redirect de MercadoPago falla específicamente para Ads (UTM presente) vs directo.",
+    "descripcion": "Reemplazar redirect dinámico de MercadoPago por preferencia pre-generada server-side al momento de cargar el preview, de modo que el botón de pago use un link estático ya válido. Eliminar cualquier lógica JS que dependa de UTM o parámetros de Ads en la construcción del link de pago, ya que puede estar generando URLs malformadas solo para tráfico pago. Agregar fallback visible si el redirect falla (mensaje de error + botón alternativo con WhatsApp/email).",
     "archivo": "checkout.html",
     "tipo": "flujo_pago",
-    "hipotesis": "Si se corrigen los errores frontend y el botón de pago de planes, el tráfico Ads y planes empezará a convertir igual que directo (actual 4 ventas en 48h)",
-    "conv_base": 4,
-    "clics_base": 96
+    "hipotesis": "Si el link de pago se pre-genera server-side sin depender de UTM params → el checkout carga correctamente para tráfico Ads y la conversión sube por encima de 0%.",
+    "conv_base": 0,
+    "clics_base": 38
   },
-  "cambio_activo_desde": "2026-12-30T23:11:32.639Z"
+  "cambio_activo_desde": "2027-01-02T17:16:29.621Z"
 }
